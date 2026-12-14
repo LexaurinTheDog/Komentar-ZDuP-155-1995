@@ -187,7 +187,7 @@ Konsolidované znění platné k **1. 1. 2026** odráží stav **po reformě 202
   - text zákona z e-Sbírky (`155-1995 Zákon o důchodovém pojištění.md`, znění k 1. 1. 2026),
   - doktrinální výklad opřený o znalost systému,
   - vazby na další zákony, jejichž text máme lokálně (zejména 582/1991 Sb., 589/1992 Sb., 187/2006 Sb., 262/2006 Sb. — ZP, 89/2012 Sb. — OZ, 427/2011 Sb. — DPS, 48/1997 Sb. — ZVZP, 280/2009 Sb. — DŘ).
-- **Žádné automatické rešerše:** komentář **necituje** konkrétní rozhodnutí NSS / ÚS / ESLP / SDEU. Tam, kde je judikatura nezbytná pro pochopení (typicky nálezy ÚS k důchodovému systému — Pl. ÚS 8/07 ke „starobní spravedlnosti", Pl. ÚS 31/09 k vázanosti důchodového věku, nálezy k mimořádné valorizaci 2023), použijeme obecný odkaz „ustálená judikatura ÚS / NSS k § X dovodila …" bez identifikace konkrétního čísla rozhodnutí.
+- **Žádné automatické rešerše:** komentář **necituje** konkrétní rozhodnutí NSS / ÚS / ESLP / SDEU. Tam, kde je judikatura nezbytná pro pochopení (typicky nálezy ÚS k důchodovému systému — Pl. ÚS 8/07 ke „starobní spravedlnosti", nálezy k mimořádné valorizaci 2023), použijeme obecný odkaz „ustálená judikatura ÚS / NSS k § X dovodila …" bez identifikace konkrétního čísla rozhodnutí.
 
 ## Jak číst komentář
 

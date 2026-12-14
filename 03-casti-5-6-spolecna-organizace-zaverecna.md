@@ -29,7 +29,7 @@
 
 #### Vztah pravidla tempus regit actum k principu zachování nabytých práv
 
-Pravidlo § 68 je vyjádřením ústavně garantovaného principu **legitimního očekávání** a **zachování nabytých práv** (čl. 1 odst. 1 Ústavy, čl. 11 Listiny). Český ústavní soud opakovaně dovodil (typicky Pl. ÚS 8/07, Pl. ÚS 17/11), že retroaktivní zhoršení důchodových nároků je ústavně nepřípustné; přechodné ustanovení § 68 této ústavní povinnosti dostává tím, že **podmínky nároku posuzuje podle zákona účinného v době vzniku skutečností nárok zakládajících**, nikoliv podle zákona účinného v době rozhodování.
+Pravidlo § 68 je vyjádřením ústavně garantovaného principu **legitimního očekávání** a **zachování nabytých práv** (čl. 1 odst. 1 Ústavy, čl. 11 Listiny). Pravé retroaktivní zhoršení důchodových nároků je ústavně nepřípustné; přechodné ustanovení § 68 této ústavní povinnosti dostává tím, že **podmínky nároku posuzuje podle zákona účinného v době vzniku skutečností nárok zakládajících**, nikoliv podle zákona účinného v době rozhodování.
 
 #### Výhrada „s odchylkami dále uvedenými"
 
@@ -51,7 +51,6 @@ Pravidlo není absolutní — § 68 sám připouští odchylky stanovené v dal�
 - *Komentované ustanovení:* § 68 ZDuP — o nárocích vzniklých před 1. 1. 1996, o nichž nebylo do tohoto dne pravomocně rozhodnuto, se rozhodne podle dosavadních předpisů (tempus regit actum).
 - *Související ustanovení téhož zákona:* § 69–73, 77 (odchylky a srovnávací výpočet); § 70 (fikce ekvivalence druhů důchodů).
 - *Související předpisy:* zákon č. 100/1988 Sb. (ZSZ) a vyhláška č. 149/1988 Sb. jako rozhodný hmotněprávní rámec; § 81 a násl., § 88 ZOPSZ (řízení, námitky); SŘS (soudní přezkum).
-- *Judikatura:* nosný závěr Ústavního soudu (typicky Pl. ÚS 8/07, Pl. ÚS 17/11) o ústavní nepřípustnosti retroaktivního zhoršení důchodových nároků a o ochraně legitimního očekávání.
 
 **4. Subsumpce.** Skutečnosti zakládající nárok (dosažení věku, získání doby, vznik nároku) nastaly před 1. 1. 1996 — znak „nárok vzniklý před 1. 1. 1996" je naplněn. Rozhodnutí nenabylo do tohoto dne právní moci — znak „nebylo pravomocně rozhodnuto" je naplněn. Proto se hmotněprávně použije ZSZ 1988, ač řízení skončilo až za účinnosti ZDuP.
 
@@ -111,7 +110,7 @@ Cézura 31. prosince 1990 odráží politicko-právní fakt: institucionální z
 
 #### Vdovecký důchod — historický a věcný kontext (odst. 3)
 
-Vdovecký důchod jako samostatný druh dávky ZSZ 1988 vůbec neznal — pozůstalostní důchod přiznával pouze vdovám. Tato systémová asymetrie byla v rozporu s rovností pohlaví (čl. 3 odst. 1 Listiny). § 69 odst. 3 ji odstraňuje retroaktivně: vdovec, jehož manželka zemřela po 31. 12. 1990, získá nárok ode dne účinnosti ZDuP, tj. od 1. 1. 1996, **i kdyby zemřelá manželka nesplňovala podmínku potřebné doby zaměstnání** (úleva oproti standardním požadavkům). Výše se stanoví podle starých předpisů ke dni 31. 12. 1995 — symetrie s důchody přiznanými před účinností ZDuP. Tato úprava byla v rozhodovací praxi NSS vykládána pro-poživatelsky (typicky 6 Ads 79/2007), a to při zohlednění principu rovnosti pohlaví.
+Vdovecký důchod jako samostatný druh dávky ZSZ 1988 vůbec neznal — pozůstalostní důchod přiznával pouze vdovám. Tato systémová asymetrie byla v rozporu s rovností pohlaví (čl. 3 odst. 1 Listiny). § 69 odst. 3 ji odstraňuje retroaktivně: vdovec, jehož manželka zemřela po 31. 12. 1990, získá nárok ode dne účinnosti ZDuP, tj. od 1. 1. 1996, **i kdyby zemřelá manželka nesplňovala podmínku potřebné doby zaměstnání** (úleva oproti standardním požadavkům). Výše se stanoví podle starých předpisů ke dni 31. 12. 1995 — symetrie s důchody přiznanými před účinností ZDuP. Tato úprava byla v rozhodovací praxi NSS vykládána pro-poživatelsky, a to při zohlednění principu rovnosti pohlaví.
 
 ##### F. Kazuistika
 
@@ -470,7 +469,7 @@ Snížení mohlo činit i 10 let oproti všeobecnému důchodovému věku — ty
 - na výpočet dopočtené doby pro účely invalidního důchodu (§ 41 odst. 4 ZDuP);
 - na souběh s předčasným důchodem (§ 31 ZDuP) — předčasný důchod se vždy vztahuje k důchodovému věku, který je u kategoriálních pojištěnců snížen.
 
-> **Judikatura:** Ústavní soud opakovaně potvrdil ústavní legitimitu zachování těchto nároků (Pl. ÚS 8/07, Pl. ÚS 31/09). Práva pracovních kategorií jsou považována za součást „zaslouženého" sociálního statusu, jejich zrušení by představovalo nepřípustnou pravou retroaktivitu.
+> **Poznámka:** Práva pracovních kategorií jsou považována za součást „zaslouženého" sociálního statusu, jejich zrušení by představovalo nepřípustnou pravou retroaktivitu.
 
 ##### F. Kazuistika
 
@@ -482,7 +481,7 @@ Snížení mohlo činit i 10 let oproti všeobecnému důchodovému věku — ty
 - *Komentované ustanovení:* § 74 ZDuP — nároky na snížení věkové hranice z I. pracovní kategorie / I. (II.) kategorie funkcí zůstávají zachovány; snížená hranice se považuje za důchodový věk pro účely ZDuP.
 - *Související ustanovení téhož zákona:* § 29 (potřebná doba pojištění); § 31 (předčasný důchod); § 41 odst. 4 (dopočtená doba); § 32, 76, 94 písm. a).
 - *Související předpisy:* zákon č. 235/1992 Sb. (zrušení pracovních kategorií); ZSZ 1988 (vznik nároku na snížení).
-- *Judikatura:* ÚS III. ÚS 1015/13 (citováno v komentáři) — nároky vzniklé snížením důchodového věku ve vazbě na zvýhodněnou kategorii zůstaly zachovány (do 31. 12. 2008 dle dikce nálezu); Pl. ÚS 8/07, Pl. ÚS 31/09 (ústavní legitimita zachování).
+- *Judikatura:* ÚS III. ÚS 1015/13 (citováno v komentáři) — nároky vzniklé snížením důchodového věku ve vazbě na zvýhodněnou kategorii zůstaly zachovány (do 31. 12. 2008 dle dikce nálezu).
 
 **4. Subsumpce.** H. získal nárok na snížení věkové hranice podle starých předpisů z titulu I. pracovní kategorie — znak § 74 naplněn. Zrušení kategorií zákonem č. 235/1992 Sb. nárok neruší. Snížená hranice (55 let) je pro účely ZDuP jeho důchodovým věkem.
 
@@ -492,7 +491,7 @@ Snížení mohlo činit i 10 let oproti všeobecnému důchodovému věku — ty
 
 ##### G. Protiargumenty a rizika
 
-- *Protiargument:* „Zrušením pracovních kategorií zanikly i navázané nároky na snížení věku." Neutralizace: § 74 výslovně tyto nároky zachovává; jejich odnětí by bylo nepřípustnou pravou retroaktivitou (Pl. ÚS 8/07).
+- *Protiargument:* „Zrušením pracovních kategorií zanikly i navázané nároky na snížení věku." Neutralizace: § 74 výslovně tyto nároky zachovává; jejich odnětí by bylo nepřípustnou pravou retroaktivitou.
 - *Protiargument:* „Snížená hranice slouží jen k dřívějšímu odchodu, ne jako ‚důchodový věk‘ pro další instituty." Neutralizace: § 74 věta druhá výslovně klade sníženou hranici naroveň důchodovému věku pro účely celého ZDuP.
 - *Slabé místo:* prokázání zařazení do I. pracovní kategorie a délky odpracované doby u historických zaměstnání s neúplnou evidencí.
 
@@ -2734,7 +2733,7 @@ Novela č. 142/2022 Sb. zařadila do § 105 odst. 4 ustanovení pro **evropské 
 
 #### Karenční dny 2008 — kompenzační fikce
 
-V roce 2008 nabyla účinnosti **karenční doba** (od 1. ledna 2008 podle zákona č. 261/2007 Sb. o stabilizaci veřejných rozpočtů) — první 3 kalendářní dny pracovní neschopnosti **nepřísluší nemocenské dávky ani plat**. Toto opatření bylo politicky velmi sporné a Ústavní soud ho v roce 2008 nálezem Pl. ÚS 1/08 zrušil k 30. 6. 2008.
+V roce 2008 nabyla účinnosti **karenční doba** (od 1. ledna 2008 podle zákona č. 261/2007 Sb. o stabilizaci veřejných rozpočtů) — první 3 kalendářní dny pracovní neschopnosti **nepřísluší nemocenské dávky ani plat**. Toto opatření bylo politicky velmi sporné a Ústavní soud ho v roce 2008 nálezem Pl. ÚS 2/08 zrušil k 30. 6. 2008.
 
 § 105b zachovává pro **rok 2008** fikci, že **i karenční dny se započítávají** jako doba pobírání nemocenských dávek pro účely důchodového pojištění — tj. **chrání pojištěnce před negativním důchodovým dopadem** karenční doby. Bez tohoto pravidla by jim období karenčních dnů „spadlo" mimo vyloučenou dobu a mohlo by jim výrazně snížit budoucí důchod.
 
@@ -2748,7 +2747,7 @@ V roce 2008 nabyla účinnosti **karenční doba** (od 1. ledna 2008 podle záko
 - *Komentované ustanovení:* § 105b — kompenzační fikce, že i karenční dny roku 2008 se považují za období pobírání dávek nemocenského pojištění.
 - *Související ustanovení téhož zákona:* § 5 odst. 2 písm. f), § 11 odst. 2 věta první, § 16 odst. 4 písm. a) (vyloučené doby), § 65 odst. 1.
 - *Související předpisy:* zákon č. 261/2007 Sb., o stabilizaci veřejných rozpočtů (zavedení karenční doby od 1. 1. 2008); předpisy o nemocenském pojištění.
-- *Judikatura:* nález ÚS Pl. ÚS 1/08, jímž byla karenční doba zrušena k 30. 6. 2008.
+- *Judikatura:* nález ÚS Pl. ÚS 2/08, jímž byla karenční doba zrušena k 30. 6. 2008.
 
 **4. Subsumpce.** Pracovní neschopnost pana M. v roce 2008 → období prvních 3 dnů, po které se nemocenské ani plat neposkytovaly, spadá pod fikci § 105b → považuje se za dobu pobírání dávek nemocenského pojištění a tedy za vyloučenou dobu dle § 16 odst. 4 písm. a).
 
@@ -2759,7 +2758,7 @@ V roce 2008 nabyla účinnosti **karenční doba** (od 1. ledna 2008 podle záko
 #### G. Protiargumenty a rizika
 
 - *Argument časového omezení:* fikce platí jen pro rok 2008. Neutralizace zbytečná — je nutné důsledně ověřit, že posuzovaná neschopnost spadá do roku 2008; mimo něj se ustanovení nepoužije.
-- *Slabé místo:* návaznost na zrušení karenční doby nálezem Pl. ÚS 1/08 k 30. 6. 2008 — pro období po tomto datu může být situace odlišná, je třeba ověřit dobový stav nemocenských předpisů.
+- *Slabé místo:* návaznost na zrušení karenční doby nálezem Pl. ÚS 2/08 k 30. 6. 2008 — pro období po tomto datu může být situace odlišná, je třeba ověřit dobový stav nemocenských předpisů.
 - *Riziko:* opomenutí aplikace fikce vede k chybnému zúžení vyloučených dob a poškození pojištěnce.
 
 #### H. Praktický závěr
@@ -2919,7 +2918,7 @@ K 31. 12. 1992 rozpad Československa vyvolal otázku, **který stát komu vypl�
 - Slovenský důchod kalkulovaný z slovenských redukčních hranic a slovenských výpočtových základů byl pro „českého" pojištěnce typicky **podstatně nižší** než český důchod.
 - Slovenský důchod nebyl valorizován českým algoritmem.
 
-Ústavní soud opakovaně (Pl. ÚS 4/06, Pl. ÚS 31/04) konstatoval, že vyloučení takových osob z plné ochrany českého důchodového systému je v rozporu s rovností (čl. 3 odst. 1 Listiny). § 106a (zařazen novelou č. 428/2011 Sb., reformou č. 274/2013 Sb. a dále) zavádí **dorovnávací přídavek** jako trvalý kompenzační mechanismus.
+Ústavní soud opakovaně (Pl. ÚS 4/06) konstatoval, že vyloučení takových osob z plné ochrany českého důchodového systému je v rozporu s rovností (čl. 3 odst. 1 Listiny). § 106a (zařazen novelou č. 428/2011 Sb., reformou č. 274/2013 Sb. a dále) zavádí **dorovnávací přídavek** jako trvalý kompenzační mechanismus.
 
 #### Podmínky nároku (odst. 1)
 
@@ -3559,11 +3558,10 @@ ZDuP — v částech V a VI stejně jako v ostatních částech — **neobsahuje
 - **rovnosti** (čl. 3 odst. 1 Listiny) — viz § 69 odst. 3 (vyrovnání vdov/vdovců), § 105 odst. 2 (manžel/manželka prezidenta);
 - **práva na přiměřené hmotné zabezpečení ve stáří, invaliditě a nezpůsobilosti k práci** (čl. 30 odst. 1 Listiny) — celkový smysl ZDuP.
 
-Ústavní soud opakovaně potvrdil ústavnost přechodných ustanovení ZDuP — typicky:
-- **Pl. ÚS 8/07** (zachování práv pracovních kategorií);
-- **Pl. ÚS 31/09** (hornické důchody);
-- **Pl. ÚS 4/06** a **Pl. ÚS 31/04** (dorovnávací přídavek pro česko-slovenské důchodce);
-- **Pl. ÚS 1/08** (karenční doba — zrušena pro porušení čl. 30 Listiny);
+Ústavní soud se k důchodovému a navazujícímu sociálnímu zabezpečení opakovaně vyjádřil — typicky:
+- **Pl. ÚS 8/07** (redukční hranice při výpočtu důchodu — § 15 zrušen k 30. 9. 2011);
+- **Pl. ÚS 4/06** (vyrovnávací přídavek pro česko-slovenské důchodce — zrušen rozsudek NSS pro porušení rovnosti);
+- **Pl. ÚS 2/08** (karenční doba — zrušena pro porušení čl. 30 Listiny);
 - **Pl. ÚS 30/23** (mimořádné snížení valorizace — uznáno za ústavní).
 
 Tato judikatura tvoří **interpretační vodítko** pro aplikaci §§ 68–110 ZDuP a její kontinuální studium je nezbytnou součástí kompetentní práce s důchodovým právem.

@@ -373,7 +373,7 @@ Odst. 4 podrobně vymezuje, **kdy je splněna podmínka výchovy dítěte** pro 
 | Žena se ujala výchovy po 8. roku věku dítěte | **5 let** osobní péče do zletilosti dítěte (s výjimkou — žena nesměla přestat pečovat před zletilostí) |
 | Dítě zemřelo po dosažení 5 let věku | Osobní péče **od narození do úmrtí** dítěte |
 
-„Osobní péče" zahrnuje péči **vlastní matky, osvojitelky a osoby, která dítě převzala do péče nahrazující péči rodičů**. Vylučuje se péče toliko finanční (např. placení výživného). Skutečnost péče se posuzuje **podle materiálního obsahu** — judikatura NSS (např. rozsudek čj. 4 Ads 50/2008-49) zdůraznila, že nelze formálně vykládat „osobní péči" jen na základě údaje v rodném listě nebo trvalého pobytu, nýbrž je třeba prokázat skutečný výkon péče (svědky, dokumenty z mateřské školy, lékařskými záznamy ad.).
+„Osobní péče" zahrnuje péči **vlastní matky, osvojitelky a osoby, která dítě převzala do péče nahrazující péči rodičů**. Vylučuje se péče toliko finanční (např. placení výživného). Skutečnost péče se posuzuje **podle materiálního obsahu** — judikatura NSS (např. rozsudek ze dne 22. 8. 2025, čj. 7 Ads 263/2024-22) zdůraznila, že nelze formálně vykládat „osobní péči" jen na základě formálních údajů (např. evidence mateřské či rodičovské dovolené), nýbrž je třeba pečlivě hodnotit konkrétní okolnosti a skutečný výkon péče (svědky, dokumenty z mateřské školy, lékařskými záznamy ad.).
 
 > **Praktický postup.** Žádost o snížení důchodového věku z důvodu výchovy dětí se podává na okresní (městské) správě sociálního zabezpečení (OSSZ), která posoudí splnění podmínek na základě **podkladů** předložených pojištěnkou (čestné prohlášení, rodné listy, případně svědecké výpovědi). Negativní rozhodnutí lze napadnout námitkami a poté správní žalobou (§ 88 ZOPSZ → § 65 a násl. SŘS).
 
@@ -387,7 +387,7 @@ Odst. 4 podrobně vymezuje, **kdy je splněna podmínka výchovy dítěte** pro 
 - *Komentované ustanovení:* § 32 odst. 1 a 2 (důchodový věk žen podle počtu dětí, přechodné generace), odst. 4 (podmínky výchovy).
 - *Související ustanovení téhož zákona:* § 34a (zvýšení za vychované dítě — stejné podmínky výchovy), příloha č. 1 (tabulka důchodového věku).
 - *Související předpisy:* čl. 3 odst. 1 a čl. 30 Listiny (rovnost, hmotné zabezpečení); zákon č. 582/1991 Sb. (řízení před OSSZ).
-- *Judikatura:* ÚS Pl.ÚS 53/04 (diferenciace věku žen má legitimní cíl, vyrovnání musí být postupné); NSS 3 Ads 70/2008 (výchova dítěte ovlivňuje jen důchodový věk, ne procentní výměru); NSS 19 Ad 25/2023 (zásluha náleží osobě, na níž převážně spočívala vlastní výchova).
+- *Judikatura:* ÚS Pl.ÚS 53/04 (diferenciace věku žen má legitimní cíl, vyrovnání musí být postupné); NSS 3 Ads 70/2008 (výchova dítěte ovlivňuje jen důchodový věk, ne procentní výměru); KS v Ostravě 19 Ad 25/2023 (rozsudek ze dne 31. 1. 2024; zásluha náleží osobě, na níž převážně spočívala vlastní výchova).
 
 **4. Subsumpce.** Dvě děti od narození: 10 let osobní péče do zletilosti — splněno. Dvě děti od 9 let dítěte: ujala se po 8. roce → postačí 5 let péče; paní pečovala 6 let → splněno, pokud nepřestala pečovat před zletilostí. Při čtyřech uznaných dětech → důchodový věk dle odst. 1 písm. b) bod 2 (pro narozené před 1936) resp. dle přílohy č. 1 (přechodné generace 1936–1973).
 
@@ -590,7 +590,7 @@ Sazba je předmětem **postupného snižování** zavedeného reformou 2024:
 
 Snižování sazby o 0,005 procentního bodu ročně po dobu 9 let (2026–2034) má vyjádřit **fiskální adaptaci systému na demografický tlak** — bez snížení nominálních důchodů, ale s postupným ochlazováním tempa jejich růstu. Kumulativní dopad: pojištěnec s 40 lety pojištění dostane v roce 2026 procentní výměru 1,495 % × 40 = **59,8 % výpočtového základu**, zatímco v roce 2035 to bude 1,45 % × 40 = **58 %** — pokles o **3 % výpočtového základu**.
 
-> **Politický kontext reformy.** Snížení sazby bylo součástí **balíčku úsporných opatření** Fialovy vlády schváleného v září 2023 (zákon č. 270/2023 Sb.). Reforma byla doplněna o zvýšení odvodů samostatně výdělečně činných (zákon č. 349/2023 Sb. — konsolidační balíček) a zpřísnění předčasných důchodů (§ 31). Ústavní soud nálezem Pl. ÚS 1/24 (k jiné části konsolidačního balíčku) potvrdil ústavní konformitu legislativní úspory v rozsahu, v jakém je proporcionální.
+> **Politický kontext reformy.** Snížení sazby bylo součástí **balíčku úsporných opatření** Fialovy vlády schváleného v září 2023 (zákon č. 270/2023 Sb.). Reforma byla doplněna o zvýšení odvodů samostatně výdělečně činných (zákon č. 349/2023 Sb. — konsolidační balíček) a zpřísnění předčasných důchodů (§ 31).
 
 #### Redukce náhradních dob (odst. 2)
 
@@ -640,7 +640,7 @@ Odst. 4 nabízí **kompromisní cestu**: pojištěnec může pobírat **polovinu
 
 ##### G. Protiargumenty a rizika
 
-- *Protiargument:* „Snižování sazby na 1,45 % je protiústavní zásah do nabytých práv." — Neutralizace: sazba se aplikuje dle roku přiznání, nejde o retroaktivitu; ÚS Pl.ÚS 1/24 aproboval proporcionální úspory.
+- *Protiargument:* „Snižování sazby na 1,45 % je protiústavní zásah do nabytých práv." — Neutralizace: sazba se aplikuje dle roku přiznání, nejde o retroaktivitu.
 - *Protiargument:* „Bonus 1,5 % / 90 dnů je stejný jako roční sazba." — Neutralizace: 1,5 % za 90 dnů znamená cca 6 % ročně, tedy 4× rychlejší než roční sazba 1,5 %.
 - *Slabé místo:* Volba mezi variantami (plná/poloviční výplata, nepobírání) je ekonomicky komplexní a závisí na výši výpočtového základu — u nízkých základů má bonifikace malou absolutní hodnotu.
 
@@ -678,7 +678,7 @@ Sazba klesá dle roku přiznání (1,5 % → 1,45 %); odložení důchodu s prac
 
 Klíčový rys: dávka je **genderově neutrální** — odst. 3 výslovně stanoví, že podmínky výchovy podle § 32 odst. 4 platí i pro muže. Tím se § 34a stává nástrojem **vyrovnání postavení otců** vzhledem k matkám, které mají snížený důchodový věk (§ 32 odst. 1 písm. b — historické generace) i další specifika.
 
-> **Ústavněprávní rozměr.** Zavedení § 34a bylo reakcí na nálezy Ústavního soudu (Pl. ÚS 30/16 a navazující), které otevřely otázku ústavně konformní úpravy diferenciace důchodů mezi pojištěnci s dětmi a bez dětí. Dříve bylo péčí o dítě vyrovnáváno **toliko snížením důchodového věku žen** (§ 32 odst. 1) — tato kompenzace se postupně vyrovnává a § 34a doplňuje paralelní cestu, jak péči o dítě reflektovat.
+> **Ústavněprávní rozměr.** Zavedení § 34a souvisí s otázkou ústavně konformní úpravy diferenciace důchodů mezi pojištěnci s dětmi a bez dětí. Dříve bylo péčí o dítě vyrovnáváno **toliko snížením důchodového věku žen** (§ 32 odst. 1) — tato kompenzace se postupně vyrovnává a § 34a doplňuje paralelní cestu, jak péči o dítě reflektovat.
 
 #### Pravidlo „jedno dítě — jedna osoba" (odst. 3 věta druhá)
 
@@ -702,7 +702,7 @@ Pravidlo se vztahuje na **úmyslné** trestné činy (nedbalostní jsou vylouče
 - *Komentované ustanovení:* § 34a odst. 1 a 2 (zvýšení 500 Kč za dítě), odst. 3 (genderově neutrální, pravidlo „jedno dítě — jedna osoba", péče v největším rozsahu), odst. 4 (výluka pro pachatele).
 - *Související ustanovení téhož zákona:* § 32 odst. 4 (podmínky výchovy se aplikují i zde), § 33 odst. 2 (zvýšení se započítává do minima procentní výměry).
 - *Související předpisy:* zákon č. 323/2021 Sb. (zavedení § 34a od 2023); trestní zákoník (vymezení dotčených úmyslných trestných činů); zákon č. 269/1994 Sb. (rejstřík trestů).
-- *Judikatura:* Pl.ÚS 30/16 (impuls k úpravě diferenciace důchodů podle dětí); NSS 19 Ad 25/2023 (zásluha náleží osobě převážně pečující).
+- *Judikatura:* KS v Ostravě 19 Ad 25/2023 (rozsudek ze dne 31. 1. 2024; zásluha náleží osobě převážně pečující).
 
 **4. Subsumpce.** Tři děti, péče v největším rozsahu na straně matky → zvýšení 3 × 500 = 1 500 Kč náleží matce, nikoli otci (zákaz dvojího zápočtu, odst. 3). U otce by navíc u dotčeného dítěte zasáhla výluka odst. 4 (úmyslný trestný čin proti zdraví dítěte → zvýšení za toto dítě nenáleží).
 
