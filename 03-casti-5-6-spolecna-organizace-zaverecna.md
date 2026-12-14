@@ -3160,7 +3160,7 @@ Vyplácí se **spolu s českým starobním důchodem** (stejnou splátkou, stejn
 
 #### Valorizace 2023–2024 jako kontroverzní precedent
 
-V roce 2023 vláda navrhla a Parlament schválil **mimořádné snížení valorizačního kroku** zákonem č. 71/2023 Sb. — výrazné odklonění od dosud automatického vzorce zakotveného v § 67 ZDuP. Ústavní soud nálezem Pl. ÚS 22/23 v listopadu 2023 zákon **neopravil** — uznal legitimitu fiskálního zájmu vlády. To otevřelo prostor pro další **politická rozhodnutí o valorizaci**, jež nemusí přesně sledovat zákonný vzorec. Reformovaný § 67 ZDuP (po novele č. 270/2023 Sb.) výslovně připouští diskreci vlády při mimořádných situacích.
+V roce 2023 vláda navrhla a Parlament schválil **mimořádné snížení valorizačního kroku** zákonem č. 71/2023 Sb. — výrazné odklonění od dosud automatického vzorce zakotveného v § 67 ZDuP. Ústavní soud nálezem Pl. ÚS 30/23 ze dne 17. 1. 2024 (č. 36/2024 Sb.) zákon **nezrušil** — uznal legitimitu fiskálního zájmu vlády. To otevřelo prostor pro další **politická rozhodnutí o valorizaci**, jež nemusí přesně sledovat zákonný vzorec. Reformovaný § 67 ZDuP (po novele č. 270/2023 Sb.) výslovně připouští diskreci vlády při mimořádných situacích.
 
 #### Hornictví — speciální zmocnění (odst. 2)
 
@@ -3193,7 +3193,7 @@ Klíčové nařízení: **nařízení vlády č. 363/2009 Sb.** (Příplatek a s
 
 - *Argument neústavnosti delegace (Pl. ÚS 8/07):* vláda upravuje redukční hranice bez zákonných limitů. Neutralizace: čl. 79 odst. 3 Ústavy delegaci připouští; u hornictví jsou meze v zákoně vymezeny, kritika ÚS mířila na jinou část úpravy.
 - *Slabé místo:* prokázání výkonu hornické práce po 31. 12. 1992 závisí na potvrzení zaměstnavatele, který už nemusí existovat.
-- *Riziko (valorizace):* po Pl. ÚS 22/23 a novele č. 270/2023 Sb. má vláda širší diskreci u mimořádné valorizace dle § 67 — nařízení nemusí přesně sledovat dřívější automatický vzorec, což snižuje předvídatelnost.
+- *Riziko (valorizace):* po Pl. ÚS 30/23 a novele č. 270/2023 Sb. má vláda širší diskreci u mimořádné valorizace dle § 67 — nařízení nemusí přesně sledovat dřívější automatický vzorec, což snižuje předvídatelnost.
 
 #### H. Praktický závěr
 
@@ -3203,7 +3203,7 @@ Klíčové nařízení: **nařízení vlády č. 363/2009 Sb.** (Příplatek a s
 - [ ] Identifikovat příslušné prováděcí nařízení vlády pro daný kalendářní rok (§ 107 odst. 1).
 - [ ] U hornictví ověřit zahájení práce před 1. 1. 1993 a výkon kvalifikované práce (odst. 2).
 - [ ] Posoudit, zda nařízení nepřekročilo meze zmocnění (ne výhodněji než k 31. 12. 1992).
-- [ ] Při sporu o valorizaci zohlednit diskreci vlády po Pl. ÚS 22/23 a novele č. 270/2023 Sb.
+- [ ] Při sporu o valorizaci zohlednit diskreci vlády po Pl. ÚS 30/23 a novele č. 270/2023 Sb.
 
 **Typicky rozhodné důkazy / podklady:** příslušné nařízení vlády (zejm. č. 363/2009 Sb.), potvrzení zaměstnavatele o výkonu hornické práce, evidence pracovní kategorie před 1993, statistické údaje o průměrné mzdě a inflaci.
 
@@ -3564,7 +3564,7 @@ ZDuP — v částech V a VI stejně jako v ostatních částech — **neobsahuje
 - **Pl. ÚS 31/09** (hornické důchody);
 - **Pl. ÚS 4/06** a **Pl. ÚS 31/04** (dorovnávací přídavek pro česko-slovenské důchodce);
 - **Pl. ÚS 1/08** (karenční doba — zrušena pro porušení čl. 30 Listiny);
-- **Pl. ÚS 22/23** (mimořádné snížení valorizace — uznáno za ústavní).
+- **Pl. ÚS 30/23** (mimořádné snížení valorizace — uznáno za ústavní).
 
 Tato judikatura tvoří **interpretační vodítko** pro aplikaci §§ 68–110 ZDuP a její kontinuální studium je nezbytnou součástí kompetentní práce s důchodovým právem.
 
