@@ -4172,7 +4172,7 @@ Mechanismus snížení je stejný — 300 Kč za každý i započatý rok doby v
 - **Kolektivní vina** — snížení je „za funkci", nikoli za konkrétní protiprávní jednání; nedostatek individualizovaného posouzení míry zavinění;
 - **Pozdní reakce** — 35 let po pádu režimu může být **proporcionálně nepřiměřená**.
 
-Tato otázka bude pravděpodobně předmětem **nálezu Ústavního soudu**. K obdobné úpravě v Polsku (zákon z 16. prosince 2016 o snížení důchodů funkcionářů komunistických bezpečnostních složek) ECHR v rozhodnutí 8 června 2023 (Olesiak vs. Polsko a další) potvrdil ústavní (resp. konvenční) konformitu — ale s důrazem na nutnost individuálního posouzení.
+Tato otázka bude pravděpodobně předmětem **nálezu Ústavního soudu**. K obdobné polské úpravě (zákon z 23. ledna 2009, kterým byly sníženy důchody bývalých funkcionářů státních bezpečnostních složek) ESLP v rozhodnutí *Cichopek a další proti Polsku* (dec.), č. 15189/10, ze dne 14. 5. 2013 odmítl stížnosti namítající porušení ochrany majetku (čl. 1 Protokolu č. 1) jako zjevně neopodstatněné, neboť snížení nepředstavovalo pro stěžovatele nepřiměřené a nadměrné břemeno; k pozdější, přísnější polské úpravě ze 16. prosince 2016 se tento závěr přímo nevztahuje.
 
 #### Datum účinnosti snížení (odst. 5)
 
@@ -4197,17 +4197,17 @@ Pokud je snížený starobní důchod vyplácen v souběhu s vdovským/vdovecký
 - *Komentované ustanovení:* § 67f odst. 1 (snížení k 29. 2. 2024 / 31. 10. 2026), odst. 2 a 3 (dolní hranice), odst. 5 (datum provedení dle předání seznamu), odst. 6 (souběh s vdovským).
 - *Související ustanovení téhož zákona:* § 67d (definice, výjimky, seznam), § 67e (nově přiznané důchody), § 67g (vyloučení přeplatku — ex nunc), § 59 (souběh).
 - *Související předpisy:* zákon č. 262/2011 Sb. (§ 8); zákon č. 198/1993 Sb.; čl. 11 Listiny a čl. 1 Dodatkového protokolu k EÚLP (ochrana majetku).
-- *Judikatura:* NSS 1 Ads 116/2025-26 (legitimní rozlišovací kritérium); ESLP Olesiak proti Polsku (8. 6. 2023) — snížení důchodů funkcionářů komunistických bezpečnostních složek je konvenčně konformní, s důrazem na individuální posouzení.
+- *Judikatura:* NSS 1 Ads 116/2025-26 (legitimní rozlišovací kritérium); ESLP *Cichopek a další proti Polsku* (dec.), č. 15189/10, 14. 5. 2013 — snížení důchodů bývalých funkcionářů státních bezpečnostních složek podle polského zákona z roku 2009 nepředstavovalo nepřiměřené a nadměrné břemeno, stížnosti dle čl. 1 Protokolu č. 1 zjevně neopodstatněné.
 
 **4. Subsumpce.** Paní R. je ve skupině B; důchod přiznán před 1. 11. 2026 → odst. 1 věta druhá. Snížení 300 Kč za rok od splátky splatné v listopadu 2026 (seznam předán do 30. 4. 2026 — odst. 5). Jde o **nepřímou retroaktivitu** (úprava do budoucna u dosavadního důchodu), nikoli pravou — již vyplacené částky se nevracejí (§ 67g). Snížení respektuje dolní hranici (odst. 2, 3).
 
-**5. Řešení.** Snížení je v zásadě přípustné: je ex nunc, chrání minimum a sleduje legitimní cíl. Ústavněprávní výhrada má reálnou váhu (kolektivnost kritéria, odstup 35 let), avšak dosavadní judikatura (NSS, ESLP Olesiak) svědčí pro konformitu. Procesní krok: uplatnit námitky, případně iniciovat ústavní přezkum; do té doby snížení platí. U souběhu s vdovským důchodem ověřit postup dle odst. 6 (snížení z „čisté" výměry, pak § 59).
+**5. Řešení.** Snížení je v zásadě přípustné: je ex nunc, chrání minimum a sleduje legitimní cíl. Ústavněprávní výhrada má reálnou váhu (kolektivnost kritéria, odstup 35 let), avšak dosavadní judikatura (NSS, ESLP Cichopek) svědčí pro konformitu. Procesní krok: uplatnit námitky, případně iniciovat ústavní přezkum; do té doby snížení platí. U souběhu s vdovským důchodem ověřit postup dle odst. 6 (snížení z „čisté" výměry, pak § 59).
 
 **6. Varianty.** (a) Kdyby paní R. vykonávala i funkci skupiny A (písm. a–j), snížení dle věty druhé by se započetlo jen jako rozdíl oproti dříve provedenému snížení skupiny A (odst. 1 věta třetí). (b) Kdyby byl seznam předán plátci později (např. v červenci 2027), snížení by se provedlo až od splátky ve třetím měsíci po předání (odst. 5).
 
 ##### G. Protiargumenty a rizika
 
-- *Protiargument:* „Snížení dříve přiznaného důchodu porušuje legitimní očekávání a ochranu majetku (čl. 11 Listiny, čl. 1 Protokolu č. 1)." Neutralizace: jde o nepřímou retroaktivitu ex nunc, s chráněným minimem a legitimním cílem; ESLP Olesiak takovou úpravu aproboval.
+- *Protiargument:* „Snížení dříve přiznaného důchodu porušuje legitimní očekávání a ochranu majetku (čl. 11 Listiny, čl. 1 Protokolu č. 1)." Neutralizace: jde o nepřímou retroaktivitu ex nunc, s chráněným minimem a legitimním cílem; ESLP obdobné polské snížení z roku 2009 neshledal nepřiměřeným (Cichopek a další proti Polsku, dec., č. 15189/10).
 - *Protiargument:* „Kolektivní vina bez individuálního posouzení míry zavinění." Neutralizace: vyloučení dle § 67d odst. 2 individualizují; ESLP však zdůrazňuje nutnost individuálního posouzení — zde latentní riziko.
 - *Slabé místo:* odstup 35 let od pádu režimu může oslabit proporcionalitu; výsledek případného nálezu Ústavního soudu je nejistý.
 
