@@ -118,7 +118,7 @@ Vytěženo bylo 75 judikatorních tezí z 69 místních rozhodnutí.
 
 ### [§ 32 — Důchodový věk](https://e-sbirka.gov.cz/sb/1995/155#par_32)
 
-- *NSS* [19 Ad 25/2023 - 27](judikatura/NSS-19-Ad-25-2023-27.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/720370)) — 31. 1. 2024, citovaná pasáž
+- *KS v Ostravě* [19 Ad 25/2023 - 27](judikatura/NSS-19-Ad-25-2023-27.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/720370)) — 31. 1. 2024, citovaná pasáž
   > „zohlednění péče ve větším rozsahu pro účely uznání a zápočtu výchovy nemá zhola nic společného s hmotným zajištěním dítěte (rodiny), tzn. není tu rovnítko mezi výchovou v duchu dotčené právní úpravy a získáváním finančních prostředků – výdělečnou činností (srov. § 34a odst. 3 a § 32 odst. 4 zákona č. 155/1995 Sb., o důchodovém pojištění, v rozhodném znění) … Zákonodárcem přiznaná zásluha se pak týká jednoznačně toho z pojištěnců, na kterém (převážně) spočívala vlastní výchova…“
 - *NSS* [3 Ads 70/2008 - 122](judikatura/NSS-3-Ads-70-2008-122.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/613203)) — 23. 10. 2008, citovaná pasáž
   > „podmínka výchovy dítěte ve smyslu § 32 zákona č. 155/1995 Sb. může mít vliv pouze na určení důchodového věku stěžovatelky, nikoli na výpočet procentní výměry důchodu…“
