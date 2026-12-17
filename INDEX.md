@@ -51,10 +51,11 @@ Aktuální znění k **1. 1. 2026** (e-Sbírka `SB-1995-00155_2026-01-01`, dokum
 | Rok | Předpis / Reforma | Obsah |
 |---|---|---|
 | 1996 | 155/1995 Sb. | Přijetí, účinnost (nahradil 100/1988) |
-| 2003 | Novela | Zápočet 4 let péče o dítě |
-| 2010 | 220/2010 Sb. | Postupné zvyšování věku na 65 let |
-| 2013 | II. pilíř | Spoření důchodu zavedeno |
-| 2016 | Zrušení II. pilíře | Návrat na čistý I. pilíř |
+| 2004 | 425/2003 Sb. | Důchodový věk 63 let (muži), zrušení předčasného důchodu podle § 30 odst. 1 |
+| 2010 | 306/2008 Sb. | Postupné zvyšování věku na 65 let, minimální doba pojištění 35 let |
+| 2011 | 220/2011 Sb. | Nové redukční hranice po Pl. ÚS 8/07 |
+| 2013 | II. pilíř (426/2011 Sb.) | Spoření důchodu zavedeno |
+| 2016 | Zrušení II. pilíře (376/2015 Sb.) | Návrat na čistý I. pilíř |
 | 2023 | 71/2023 Sb. | Výjimečná valorizace (omezení) |
 | 2023 | 270/2023 Sb. | Zpřísnění předčasného důchodu, valorizace 1/3 reálných mezd |
 | 2024 | 417/2024 Sb. | Sazba 1,5 → 1,45 %, věk 67 let (ročníky po 1988) |

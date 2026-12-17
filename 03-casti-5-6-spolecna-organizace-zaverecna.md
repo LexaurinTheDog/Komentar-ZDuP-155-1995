@@ -4,7 +4,7 @@
 >
 > **Procesní rámec:** Sám ZDuP neobsahuje vlastní procesní ustanovení o orgánech, o řízení o důchodu, opravných prostředcích, výplatě a srážkách — tato úprava je systematicky vyčleněna do **zákona č. 582/1991 Sb., o organizaci a provádění sociálního zabezpečení** (dále „**ZOPSZ**"). Ten zřizuje a vymezuje pravomoc **České správy sociálního zabezpečení** (ČSSZ, sídlo Křížová 25, Praha 5–Smíchov) a **okresních správ sociálního zabezpečení** (OSSZ, v Praze Pražská správa sociálního zabezpečení — PSSZ, v Brně Městská správa sociálního zabezpečení — MSSZ); upravuje řízení o důchodu (§§ 81 a násl. ZOPSZ — 90denní lhůta k rozhodnutí), činnost **lékařské posudkové služby** (LPS — § 8 ZOPSZ, posuzování invalidity), **opravné prostředky** (námitky k ČSSZ podle § 88 ZOPSZ a žaloba ve správním soudnictví podle § 65 a násl. SŘS), **výplatu** důchodu (§ 116 ZOPSZ — měsíčně, prostřednictvím České pošty, s. p., nebo na bankovní účet) a **srážky** z důchodu (§ 121 ZOPSZ ve spojení s § 276 a násl. OSŘ). ZDuP odkazuje na ZOPSZ v ř. pozn. 1, na zákon č. 589/1992 Sb. o pojistném pak v ř. pozn. 17. Pro úplnost obrazu důchodového systému je proto nutné číst ZDuP a ZOPSZ jako dva navzájem se doplňující kodexy: ZDuP definuje **hmotné právo** (kdo, kdy, na co a v jaké výši má nárok), ZOPSZ vymezuje **procesní rámec** (kdo, jakým postupem a v jakých lhůtách o tom rozhoduje).
 >
-> **Reformní kontext k 1. 1. 2026:** Konsolidované znění k 1. 1. 2026 zachycuje zákon po několika vlnách parametrických reforem. Z hlediska přechodných ustanovení jsou významné zejména: (i) **valorizační reforma 2023** (zákon č. 71/2023 Sb. — mimořádné snížení valorizačního vzorce, viz komentář k § 67 v předchozí kapitole); (ii) **důchodová reforma 2024** (zákon č. 270/2023 Sb. — nové § 67aa s dočasným přídavkem k důchodu, postupné zvyšování důchodového věku na cílových 67 let podle Přílohy č. 1, zpřísnění předčasných důchodů); (iii) **reforma posuzování invalidity** novelou č. 220/2025 Sb. (změny v hodnocení pracovní schopnosti, viz vyhláška MPSV č. 359/2009 Sb. ve znění pozdějších předpisů, na niž odkazuje § 108 odst. 1 písm. a) ZDuP). **Návrh zavedení III. pilíře jako kapitalizovaného důchodového systému** předložený vládou v roce 2025 nebyl k datu konsolidace přijat — systém zůstává jednopilířový (státní průběžný systém PAYG), doplněný dobrovolným penzijním připojištěním podle zákona č. 427/2011 Sb.
+> **Reformní kontext k 1. 1. 2026:** Konsolidované znění k 1. 1. 2026 zachycuje zákon po několika vlnách parametrických reforem. Z hlediska přechodných ustanovení jsou významné zejména: (i) **valorizační opatření 2023** (zákon č. 71/2023 Sb. — omezení mimořádné valorizace v červnu 2023, § 67ca; zákon č. 270/2023 Sb. — nová valorizační pravidla, § 67aa s dočasným přídavkem k důchodu, zpřísnění předčasných důchodů; viz komentář k § 67 v předchozí kapitole); (ii) **důchodová reforma 2024** (zákon č. 417/2024 Sb. — postupné zvyšování důchodového věku na cílových 67 let podle § 32 a přílohy č. 1, snižování sazby procentní výměry). Systém zůstává průběžně financovaný (PAYG), doplněný dobrovolným doplňkovým penzijním spořením podle zákona č. 427/2011 Sb.
 
 ---
 
@@ -3159,7 +3159,7 @@ Vyplácí se **spolu s českým starobním důchodem** (stejnou splátkou, stejn
 
 #### Valorizace 2023–2024 jako kontroverzní precedent
 
-V roce 2023 vláda navrhla a Parlament schválil **mimořádné snížení valorizačního kroku** zákonem č. 71/2023 Sb. — výrazné odklonění od dosud automatického vzorce zakotveného v § 67 ZDuP. Ústavní soud nálezem Pl. ÚS 30/23 ze dne 17. 1. 2024 (č. 36/2024 Sb.) zákon **nezrušil** — uznal legitimitu fiskálního zájmu vlády. To otevřelo prostor pro další **politická rozhodnutí o valorizaci**, jež nemusí přesně sledovat zákonný vzorec. Reformovaný § 67 ZDuP (po novele č. 270/2023 Sb.) výslovně připouští diskreci vlády při mimořádných situacích.
+V roce 2023 vláda navrhla a Parlament schválil **mimořádné snížení valorizačního kroku** zákonem č. 71/2023 Sb. — výrazné odklonění od dosud automatického vzorce zakotveného v § 67 ZDuP. Ústavní soud nálezem Pl. ÚS 30/23 ze dne 17. 1. 2024 (č. 36/2024 Sb.) návrh na zrušení § 67ca **zamítl** — nešlo o pravou retroaktivitu a zásah do legitimního očekávání byl ospravedlněn veřejným zájmem na stabilitě veřejných financí. Zákonodárce tak může valorizační parametry měnit i krátce před jejich aplikací. Novela č. 270/2023 Sb. pak mimořádnou valorizaci upravila nově přímo v zákoně (§ 67a — zvýšení odpovídající 30 % růstu cen, doplněné dočasným přídavkem podle § 67aa); výši zvýšení stanoví prováděcí předpis podle zákonných parametrů.
 
 #### Hornictví — speciální zmocnění (odst. 2)
 
@@ -3192,7 +3192,7 @@ Klíčové nařízení: **nařízení vlády č. 363/2009 Sb.** (Příplatek a s
 
 - *Argument neústavnosti delegace (Pl. ÚS 8/07):* vláda upravuje redukční hranice bez zákonných limitů. Neutralizace: čl. 79 odst. 3 Ústavy delegaci připouští; u hornictví jsou meze v zákoně vymezeny, kritika ÚS mířila na jinou část úpravy.
 - *Slabé místo:* prokázání výkonu hornické práce po 31. 12. 1992 závisí na potvrzení zaměstnavatele, který už nemusí existovat.
-- *Riziko (valorizace):* po Pl. ÚS 30/23 a novele č. 270/2023 Sb. má vláda širší diskreci u mimořádné valorizace dle § 67 — nařízení nemusí přesně sledovat dřívější automatický vzorec, což snižuje předvídatelnost.
+- *Riziko (valorizace):* Pl. ÚS 30/23 potvrdil, že zákonodárce může valorizační parametry změnit i krátce před jejich aplikací, a novela č. 270/2023 Sb. mimořádnou valorizaci zúžila (§ 67a — 30 % růstu cen); dlouhodobá předvídatelnost výše valorizace je proto omezená.
 
 #### H. Praktický závěr
 
@@ -3202,7 +3202,7 @@ Klíčové nařízení: **nařízení vlády č. 363/2009 Sb.** (Příplatek a s
 - [ ] Identifikovat příslušné prováděcí nařízení vlády pro daný kalendářní rok (§ 107 odst. 1).
 - [ ] U hornictví ověřit zahájení práce před 1. 1. 1993 a výkon kvalifikované práce (odst. 2).
 - [ ] Posoudit, zda nařízení nepřekročilo meze zmocnění (ne výhodněji než k 31. 12. 1992).
-- [ ] Při sporu o valorizaci zohlednit diskreci vlády po Pl. ÚS 30/23 a novele č. 270/2023 Sb.
+- [ ] Při sporu o valorizaci zohlednit Pl. ÚS 30/23 a pravidla § 67 a 67a ve znění novely č. 270/2023 Sb.
 
 **Typicky rozhodné důkazy / podklady:** příslušné nařízení vlády (zejm. č. 363/2009 Sb.), potvrzení zaměstnavatele o výkonu hornické práce, evidence pracovní kategorie před 1993, statistické údaje o průměrné mzdě a inflaci.
 
@@ -3446,7 +3446,7 @@ Tabulka odráží **historicky podmíněné zvýhodnění žen-matek**:
 - Žena bez vychovaných dětí měla u ročníku 1936 důchodový věk **57 let**;
 - Žena s 5+ vychovanými dětmi měla u ročníku 1936 důchodový věk **53 let** — tedy **o 4 roky méně**.
 
-Postupné **sjednocování věkové hranice** mezi pohlavími a vyrovnávání dětského zvýhodnění odráží reformy 2010 (zákon č. 306/2008 Sb.) a 2024 (zákon č. 270/2023 Sb.). U ročníku **1973** je důchodový věk **65 let a 8 měsíců** **stejný pro všechny** kategorie (muže i ženy bez ohledu na počet dětí).
+Postupné **sjednocování věkové hranice** mezi pohlavími a vyrovnávání dětského zvýhodnění odráží reformy 2010 (zákon č. 306/2008 Sb.) a 2024 (zákon č. 417/2024 Sb.). U ročníku **1973** je důchodový věk **65 let a 8 měsíců** **stejný pro všechny** kategorie (muže i ženy bez ohledu na počet dětí).
 
 #### Praktický význam
 
@@ -3529,8 +3529,7 @@ V soudním řízení je pro posouzení invalidity rozhodující **revizní posud
 | 2013–2015 | II. pilíř (důchodové spoření) | § 105c |
 | 2016 | Konec necívání vojenské služby | § 102 odst. 5 |
 | 2022 | Reforma pěstounských dávek | § 102 odst. 6 |
-| 2023–2024 | Valorizační reforma, reforma důchodu (zákon č. 270/2023 Sb.) | § 107 odst. 1 písm. e) — diskreční prostor vlády |
-| 2025 | Návrh III. pilíře (kapitalizovaný systém) — **nepřijat** | — |
+| 2023–2024 | Valorizační novela (zákon č. 270/2023 Sb.), důchodová reforma (zákon č. 417/2024 Sb.) | § 107 odst. 1 písm. d) a e) — nařízení vlády o nejnižší procentní výměře a o zvýšení důchodů podle zákonných parametrů |
 
 ### Procesní páteř (ZOPSZ jako komplementární kodex)
 
@@ -3562,7 +3561,7 @@ ZDuP — v částech V a VI stejně jako v ostatních částech — **neobsahuje
 - **Pl. ÚS 8/07** (redukční hranice při výpočtu důchodu — § 15 zrušen k 30. 9. 2011);
 - **Pl. ÚS 4/06** (vyrovnávací přídavek pro česko-slovenské důchodce — zrušen rozsudek NSS pro porušení rovnosti);
 - **Pl. ÚS 2/08** (karenční doba — zrušena pro porušení čl. 30 Listiny);
-- **Pl. ÚS 30/23** (mimořádné snížení valorizace — uznáno za ústavní).
+- **Pl. ÚS 30/23** (nález ze dne 17. 1. 2024, č. 36/2024 Sb. — omezení mimořádné valorizace v červnu 2023 zákonem č. 71/2023 Sb.; návrh na zrušení § 67ca zamítnut, tři soudci připojili odlišná stanoviska).
 
 Tato judikatura tvoří **interpretační vodítko** pro aplikaci §§ 68–110 ZDuP a její kontinuální studium je nezbytnou součástí kompetentní práce s důchodovým právem.
 

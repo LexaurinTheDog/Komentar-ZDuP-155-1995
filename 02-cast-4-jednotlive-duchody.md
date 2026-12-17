@@ -2,7 +2,7 @@
 
 > **Téma kapitoly:** Část čtvrtá zákona o důchodovém pojištění představuje **hmotněprávní jádro** celého důchodového systému: zde jsou definovány **jednotlivé druhy důchodů** (starobní, invalidní, vdovský/vdovecký a sirotčí), **podmínky jejich vzniku** (věkový limit + potřebná doba pojištění), **konstrukce výpočtu** (základní výměra + procentní výměra z výpočtového základu), pravidla **souběhu nároků**, **valorizace** a **přeměna invalidního důchodu na starobní** po dosažení důchodového věku. Klíčové instituty kapitoly: **starobní důchod** (§§ 28–37e) — řádný i předčasný, včetně zvláštních úprav pro horníky a profese s rizikovým nebo záchranářským zaměstnáním; **invalidní důchod** (§§ 38–42) — třístupňová invalidita podle míry poklesu pracovní schopnosti (35–49 % / 50–69 % / 70 % a více), institut tzv. **dopočtené doby** (§ 41 odst. 5–6) i invalidní důchod z mládí (§ 42); **vdovský a vdovecký důchod** (§§ 49–51) — koncepce „roku bezpodmínečné výplaty“ a následných podmínek dalšího nároku (§ 50 odst. 2); **sirotčí důchod** (§§ 52–53); **společná ustanovení** (§§ 54–66) — souběhy, přechod nároku, dílčí důchody, vyplácení; **přeměna invalidního důchodu na starobní** dnem dosažení 65 let (§ 61a); **valorizace** (§§ 67–67c) — pravidelná i mimořádná, včetně dočasného přídavku (§ 67aa) a věkového bonusu pro 85letého a 100letého poživatele (§ 67ab); a konečně **snížení starobních důchodů představitelům komunistického režimu** (§§ 67d–67g) jako lex specialis s charakterem retributivním. Tato část je svým hmotněprávním významem srovnatelná s funkcí, jakou plní v jiných odvětvích sociálního zabezpečení katalogy dávek (např. § 16 a násl. zákona č. 187/2006 Sb., o nemocenském pojištění).
 
-> **Konsolidace k 1. 1. 2026.** Komentář reflektuje stav účinný k 1. lednu 2026, tj. po **velké důchodové reformě 2024** (zákon č. 417/2024 Sb.; předcházela jí novela č. 270/2023 Sb. o předčasných důchodech a valorizaci), která mj. ukotvila **postupné snižování procentní sazby** za rok doby pojištění z 1,5 % na 1,45 % (§ 34 odst. 1), zavedla **zvláštní úpravu pro pojištěnce narozené po roce 1988** s důchodovým věkem 67 let (§ 32 odst. 3), zpřísnila pravidla pro **předčasný starobní důchod** (§ 36 — sazba snížení 1,5 % vs. 0,9 % před reformou; minimální požadavek 45 let pojištění pro mírnější sazbu) a transformovala **valorizační mechanismus** (§ 67 odst. 6 — pouze třetina růstu reálných mezd namísto poloviny).
+> **Konsolidace k 1. 1. 2026.** Komentář reflektuje stav účinný k 1. lednu 2026, tj. po **velké důchodové reformě 2024** (zákon č. 417/2024 Sb.; předcházela jí novela č. 270/2023 Sb. o předčasných důchodech a valorizaci), která mj. ukotvila **postupné snižování procentní sazby** za rok doby pojištění z 1,5 % na 1,45 % (§ 34 odst. 1), zavedla **zvláštní úpravu pro pojištěnce narozené po roce 1988** s důchodovým věkem 67 let (§ 32 odst. 3), a upravila **předčasný starobní důchod** (§ 36 — mírnější snížení 0,75 % za každých 90 dnů při aspoň 45 letech pojištění, jinak 1,5 % podle novely č. 270/2023 Sb.). **Valorizační mechanismus** (§ 67 odst. 6 — pouze třetina růstu reálných mezd namísto poloviny) změnila již novela č. 270/2023 Sb.
 
 ---
 
@@ -240,11 +240,11 @@ Stejné pravidlo se opakuje při výpočtu výše důchodu v § 34 odst. 2 (toto
 
 #### Reforma 2023/2024 — zpřísnění předčasného důchodu
 
-§ 31 v konsolidovaném znění **podstatně zpřísnil** podmínky pro předčasný starobní důchod oproti právní úpravě platné do konce roku 2023. Změny zavedené **zákonem č. 270/2023 Sb.** (s účinností od 1. října 2023, resp. 1. ledna 2024) jsou trojí:
+§ 31 v konsolidovaném znění **podstatně zpřísnil** podmínky pro předčasný starobní důchod oproti právní úpravě platné do 30. září 2023. Změny zavedené **zákonem č. 270/2023 Sb.** (s účinností od 1. října 2023, podmínka 40 let doby pojištění od 1. října 2024) a doplněné **zákonem č. 417/2024 Sb.** jsou trojí:
 
 1. **Minimální doba pojištění byla zvýšena ze 35 na 40 let** — § 31 odst. 1 nyní striktně vyžaduje 40 let, což výrazně omezuje okruh pojištěnců, kteří mohou předčasného důchodu využít;
 2. **Maximální období „předčasnosti" bylo zkráceno z 5 na 3 roky** — pojištěnec smí jít do důchodu nejdříve 3 roky před standardním důchodovým věkem;
-3. **Sazba snížení byla zvýšena** — § 36 odst. 1 nyní stanoví snížení o **0,75 % výpočtového základu za každých i započatých 90 dnů** předčasnosti pro pojištěnce s 45+ lety doby pojištění, resp. **1,5 %** (tj. dvojnásobek) pro pojištěnce s méně než 45 lety (oproti dřívější jednotné sazbě 0,9–1,5 % v třístupňové tabulce před reformou).
+3. **Sazba snížení byla zvýšena** — novela č. 270/2023 Sb. zavedla jednotné snížení o **1,5 % výpočtového základu za každých i započatých 90 dnů** předčasnosti (oproti dřívější odstupňované sazbě 0,9–1,5 %); zákon č. 417/2024 Sb. pak v § 36 odst. 1 zavedl mírnější snížení o **0,75 %** pro pojištěnce s 45+ lety doby pojištění, zatímco pro ostatní zůstává **1,5 %** (§ 36 odst. 2).
 
 > **Praktický dopad reformy.** Pojištěnec, který chce odejít 3 roky před důchodovým věkem a má méně než 45 let pojištění, utrpí celkové snížení procentní výměry o cca **18 %** (1,5 % × 12 × 3/12 = 18 %, resp. 1,5 % × 12 čtvrtletí × 3 = 18 % — výpočet je nutno provést přesněji ze 1095 dnů / 90 = 12,17 období → ~18,25 %). U pojištěnce se 45+ lety pojištění činí toto snížení polovinu — cca 9 %. To je trvalá redukce (nikoli dočasná) — § 36 nesměřuje k „dohonění" později.
 
@@ -269,7 +269,7 @@ Existuje však jedna důležitá kompenzace: § 36 odst. 3 umožňuje **přepoč
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 31 odst. 1 (40 let doby + max. 3 roky předčasnosti), odst. 2 (den vzniku = den přiznání), odst. 3 (vylučovací účinek vůči § 29).
 - *Související ustanovení téhož zákona:* § 36 (snížení procentní výměry), § 37 odst. 2 (zákaz souběhu s výdělečnou činností do důchodového věku), § 29 odst. 5 (zápočet náhradních dob).
-- *Související předpisy:* zákon č. 270/2023 Sb. (reforma 2023/2024 — zpřísnění na 40 let a 3 roky).
+- *Související předpisy:* zákon č. 270/2023 Sb. (zpřísnění na 40 let a 3 roky); zákon č. 417/2024 Sb. (mírnější snížení při 45 letech pojištění).
 - *Judikatura:* ÚS Pl.ÚS 47/23 (předčasný důchod kompenzuje ztrátu zaměstnání v předdůchodovém věku, není standardním prodloužením řádného důchodu); ÚS I.ÚS 365/05 (splnění podmínky doby v době ČSFR nelze zpětně upírat).
 
 **4. Subsumpce.** Doba 41 let ≥ 40 let → splněno. Chybí 3 roky ≤ 3 roky → splněno (na hranici). Den vzniku nároku i přiznání = 1. 6. 2028 (nelze zpětně). Výplata dle § 37 odst. 2 ovšem **nenáleží**, vykonává-li výdělečnou činnost do dosažení důchodového věku.
@@ -348,7 +348,7 @@ Předčasný důchod po reformě 2023/2024 vyžaduje 40 let pojištění, max. 3
 
 3. **Pojištěnci narození 1974–1988** (odst. 3 věta první) — kontinuální nárůst od **65 let a 8 měsíců** (pro narozené 1974) o **1 měsíc za každý rok narození** nad 1973. Pojištěnec narozený 1980 má tedy důchodový věk **66 let a 8 měsíců** (= 65 r. 8 m. + 12 m.).
 
-4. **Pojištěnci narození po roce 1988** (odst. 3 věta druhá) — **fixní důchodový věk 67 let**. Tato hranice byla zavedena reformou 2024 a nahradila dřívější fixaci na 65 let (zákon č. 270/2023 Sb. — řízené prodloužení v reakci na demografický tlak).
+4. **Pojištěnci narození po roce 1988** (odst. 3 věta druhá) — **fixní důchodový věk 67 let**. Tato hranice byla zavedena reformou 2024 a nahradila dřívější fixaci na 65 let (zákon č. 417/2024 Sb. — řízené prodloužení v reakci na demografický tlak).
 
 > **Mezigenerační dopad.** Pojištěnec narozený v roce 1989 (typicky odcházející v roce 2056) bude mít důchodový věk **67 let**. Naproti tomu pojištěnec narozený v roce 1988 má důchodový věk 66 let a 11 měsíců (65 r. 8 m. + 15 měsíců) — meziroční skok tedy činí cca **1 měsíc**. Existuje tak ostrá hranice mezi narozenými do 31. 12. 1988 a 1. 1. 1989. Ústavní soud v plenárním nálezu Pl. ÚS 19/13 (k dřívější úpravě) potvrdil, že takovéto generační rozčlenění je ústavně přípustné, pokud nevede k nepřípustné nerovnosti — kritériem je „racionalita přechodu".
 
@@ -463,11 +463,11 @@ Odst. 2 věta druhá vylučuje **dva typy nezapočitatelných náhradních dob**
 
 #### Minimální procentní výměra (odst. 2 věta třetí)
 
-Klíčové ustanovení s **vysokou praktickou důležitostí**. Procentní výměra starobního důchodu (i se zvýšením za vychované dítě dle § 34a) nesmí být nižší než **základní výměra**. To znamená, že každý poživatel řádného starobního důchodu má zajištěnu minimální procentní výměru ve výši přibližně **4 880 Kč v roce 2026**.
+Klíčové ustanovení s **vysokou praktickou důležitostí**. Procentní výměra starobního důchodu (i se zvýšením za vychované dítě dle § 34a) nesmí být nižší než **základní výměra**. To znamená, že každý poživatel řádného starobního důchodu má zajištěnu minimální procentní výměru ve výši **4 900 Kč v roce 2026** (nařízení vlády č. 365/2025 Sb.).
 
 > **Číselná evoluce minimální procentní výměry.**
-> - 2024: 770 Kč → 2025: 990 Kč (tj. nárůst přibližně o 28 %, reflektující velmi velký skok průměrné mzdy a velkou valorizaci).
-> - **POZOR**: V dotazu zadaná hodnota „770 Kč v 2024, 990 Kč v 2025" se vztahuje na **dřívější § 33 odst. 2 větu třetí**, která stanovovala minimální procentní výměru **paušálně v Kč** (před reformou 2024). Po reformě je minimum **vázáno na základní výměru** (= 10 % průměrné mzdy) — tedy cca 4 400–4 880 Kč. Pro starší přiznané důchody se ovšem aplikuje znění platné v době přiznání (§ 56 odst. 1 ve spojení s přechodnými ustanoveními zákona č. 270/2023 Sb.).
+> - Do 31. 12. 2025 stanovila **dřívější § 33 odst. 2 věta třetí** minimální procentní výměru **paušálně** částkou **770 Kč** měsíčně.
+> - Od 1. 1. 2026 je minimum podle novely č. 417/2024 Sb. **vázáno na základní výměru** (= 10 % průměrné mzdy; pro rok 2026 4 900 Kč). U dříve přiznaných, již vyplácených starobních důchodů se procentní výměra na nové minimum dorovnává při valorizaci (§ 67 odst. 14 písm. a)).
 
 Funkčně jde o **stop-loss klauzuli**: žádný řádně přiznaný starobní důchod (pojištěnce s plnou potřebnou dobou) nesmí mít procentní výměru nižší než solidární „základní" jednotná částka. Tato dolní hranice je obzvláště významná u pojištěnců s velmi nízkými výdělky (částečné úvazky, OSVČ s minimálními vyměřovacími základy).
 
@@ -475,14 +475,14 @@ Funkčně jde o **stop-loss klauzuli**: žádný řádně přiznaný starobní d
 
 ##### F. Kazuistika
 
-**1. Modelová situace.** Pan Malý, OSVČ, platil po celý život pojistné z minimálního vyměřovacího základu. V roce 2026 mu vznikne nárok na řádný starobní důchod s vypočtenou procentní výměrou pouhých 3 200 Kč. ČSSZ mu však přizná procentní výměru ve výši základní výměry (cca 4 880 Kč). Pan Malý se diví, proč dostal více, než vyplynulo z výpočtu.
+**1. Modelová situace.** Pan Malý, OSVČ, platil po celý život pojistné z minimálního vyměřovacího základu. V roce 2026 mu vznikne nárok na řádný starobní důchod s vypočtenou procentní výměrou pouhých 3 200 Kč. ČSSZ mu však přizná procentní výměru ve výši základní výměry (4 900 Kč). Pan Malý se diví, proč dostal více, než vyplynulo z výpočtu.
 
 **2. Právní otázka.** Uplatní se minimální procentní výměra dle § 33 odst. 2 věty třetí i u pojištěnce s velmi nízkým výpočtovým základem a postačuje výpočtem zjištěná částka, nebo se zvyšuje na minimum?
 
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 33 odst. 1 (základní výměra 10 % průměrné mzdy), odst. 2 (procentní výměra a její minimum = základní výměra).
 - *Související ustanovení téhož zákona:* § 34 (sazba a výpočet), § 34a (zvýšení za dítě se započítává do minima), § 17 (průměrná mzda, výpočtový základ), § 67 odst. 5 (valorizace základní výměry).
-- *Související předpisy:* zákon č. 270/2023 Sb. (navázání minima na základní výměru); přechodná ustanovení (pro starší přiznané důchody platí znění v době přiznání).
+- *Související předpisy:* zákon č. 417/2024 Sb. (navázání minima na základní výměru); přechodná ustanovení (pro starší přiznané důchody platí znění v době přiznání).
 - *Judikatura:* NSS 6 Ads 386/2020 (do teoretické dávky se zahrnuje i základní výměra; při dílčím důchodu se krátí i základní výměra).
 
 **4. Subsumpce.** Vypočtená procentní výměra 3 200 Kč < základní výměra 4 880 Kč. Věta třetí § 33 odst. 2: procentní výměra (vč. § 34a) „činí nejméně" základní výměru. Podmínka aktivace minima splněna → procentní výměra se zvýší na 4 880 Kč.
@@ -559,7 +559,7 @@ Důchod stojí na dualismu základní (solidární) a procentní (ekvivalenční
 
 **Judikatura (z místních zdrojů):**
 
-- *NSS* [3 Ad 37/2015 - 29](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/521842) — 13. 4. 2017
+- *KS v Brně* [3 Ad 37/2015 - 29](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/521842) — 13. 4. 2017
   > „právní úprava navýšení výpočtového základu podle § 34 odst. 4 zákona č. 155/1995 Sb., o důchodovém pojištění, není v rozporu s principem rovnosti podle článku 3 Listiny základních práv a svobod, ani v rozporu s právem na přiměřené hmotné zabezpečení ve stáří podle článku 30 odst. 1 Listiny základních práv a svobod.“ … stávající důchodový systém je založen více na principu solidarity, než na principu zásluhovosti"
 - *NSS* [4 Ads 71/2011 - 56](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/622219) — 19. 8. 2011
   > „považovala-li Česká správa sociálního zabezpečení ve dříve vydaném pravomocném rozhodnutí dobu od neplatného skončení pracovního poměru do jeho skončení dohodou pro účely posouzení povinnosti vrátit přeplatek na starobním důchodu za dobu výdělečné činnosti, byť žalobkyně fakticky žádnou činnost nevykonávala, pak je povinna tutéž dobu hodnotit jako dobu výdělečné činnosti i pro účely zvyšování důchodu podle § 34 odst. 2 zákona č. 155/1995 Sb., o důchodovém pojištění"
@@ -630,7 +630,7 @@ Odst. 4 nabízí **kompromisní cestu**: pojištěnec může pobírat **polovinu
 - *Komentované ustanovení:* § 34 odst. 1 (sazba dle roku přiznání — 2028 = 1,485 %), odst. 3 (bonifikace 1,5 % za 90 dnů bez pobírání důchodu), odst. 8 (celý rok = 365 dnů).
 - *Související ustanovení téhož zákona:* § 37 odst. 1 (volba plná/poloviční výplata), § 34 odst. 4 (bonifikace s polovičním důchodem 1,5 % / 180 dnů), § 33 odst. 2 (minimum, vztah dle odst. 9).
 - *Související předpisy:* zákon č. 417/2024 Sb. (postupné snižování sazby 2026–2034).
-- *Judikatura:* NSS 3 Ad 37/2015 (systém je více solidární než zásluhový, navýšení dle § 34 není protiústavní); NSS 4 Ads 71/2011 (tatáž doba hodnocená jako výdělečná i pro zvyšování).
+- *Judikatura:* KS v Brně 3 Ad 37/2015 (systém je více solidární než zásluhový); NSS 3 Ads 129/2012-26 (navýšení dle § 34 odst. 4 není protiústavní); NSS 4 Ads 71/2011 (tatáž doba hodnocená jako výdělečná i pro zvyšování).
 
 **4. Subsumpce.** Splněn nárok dle § 29 odst. 1. Po vzniku nároku 4 roky výdělečné činnosti, nepobírá důchod ani invalidní III. stupně → aktivován odst. 3. Bonus: 4 × 365 / 90 = 16,2 období × 1,5 % ≈ 24,3 % výpočtového základu. To je výrazně více než běžný zápočet 4 let × 1,485 % = 5,94 %.
 
@@ -843,7 +843,7 @@ Pro pokračování ve výdělečné činnosti vykonávané **po dosažení důch
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 36 odst. 1 a 2 (sazby snížení 0,75 % / 1,5 % za 90 dnů podle 45 let doby), odst. 3 (přepočet při pokračování v práci).
 - *Související ustanovení téhož zákona:* § 31 (předčasný důchod), § 33 odst. 2 věta třetí (minimum — dolní hranice snížení), § 34 odst. 1, 3, 4 a 8 (sazba, bonifikace).
-- *Související předpisy:* zákon č. 270/2023 Sb. (reforma sazeb snížení).
+- *Související předpisy:* zákon č. 270/2023 Sb. (jednotné snížení 1,5 %); zákon č. 417/2024 Sb. (snížení 0,75 % při 45 letech pojištění).
 - *Judikatura:* ÚS Pl.ÚS 47/23 (účel předčasného důchodu — kompenzace ztráty zaměstnání, ne standardní prodloužení).
 
 **4. Subsumpce.** Paní má < 45 let → sazba 1,5 % / 90 dnů. 36 měsíců = cca 12 × 90 dnů → snížení cca 18 %. Po přiznání 24 měsíců práce bez pobírání důchodu → aktivace odst. 3: doba se přičte k době pojištění a o tutéž dobu se zkrátí období, za něž se snižovalo. Zbude snížení odpovídající 12 měsícům ≈ 6 %.
@@ -1305,9 +1305,9 @@ Tato úprava výrazně méně benevolentní než pro horníky (max. 5 let proti 
 
 **Judikatura (z místních zdrojů):**
 
-- *NSS* [1 Ad 20/2019 - 69](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/676067) — 4. 11. 2021
+- *MS v Praze* [1 Ad 20/2019 - 69](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/676067) — 4. 11. 2021
   > „pokud se nejedná o invaliditu vzniklou následkem pracovního úrazu, musí osoba mladší 65 let (ve smyslu ust. § 38 písm. a) zákona č. 155/1995 Sb.) kromě podmínky invalidity splňovat i podmínku získání potřebné doby pojištění; obě tyto podmínky přitom musí být splněny kumulativně, jinak příslušný nárok nevzniká. Zákon je v tomto směru formulován zcela jednoznačně a nepřipouští jinou možnost výkladu"
-- *NSS* [32 Ad 17/2024 - 56](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/743286) — 21. 5. 2025
+- *KS v Hradci Králové* [32 Ad 17/2024 - 56](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/743286) — 21. 5. 2025
   > „Pro vznik nároku na invalidní důchod pro invaliditu III. stupně podle § 38 a § 39 odst. 2 písm. c) zákona č. 155/1995 Sb., o důchodovém pojištění, nestačí, aby byla splněna pouze zdravotní podmínka, tedy pokles pracovní schopnosti o 70 %, ale musí být splněna rovněž podmínka získání potřebné doby pojištění ve smyslu § 40 citovaného zákona. Není-li splněna zákonná podmínka potřebné doby pojištění, pak žalobci nevznikl nárok na invalidní důchod, a to i přes zjištěnou invaliditu"
 
 #### Tři kumulativní podmínky vzniku nároku
@@ -1340,17 +1340,17 @@ Pojem **pracovní úraz** je definován v § 271k zákoníku práce. Vztahuje se
 - *Komentované ustanovení:* § 38 (kumulativní podmínky: věk < 65 let, invalidita, potřebná doba pojištění NEBO pracovní úraz).
 - *Související ustanovení téhož zákona:* § 39 (definice a stupně invalidity), § 40 (potřebná doba pojištění), § 29 (vylučovací vztah ke starobnímu důchodu), § 61a (přeměna v 65 letech).
 - *Související předpisy:* § 271k zákoníku práce (pracovní úraz); zákon č. 187/2006 Sb. (nemoc z povolání).
-- *Judikatura:* NSS 32 Ad 17/2024 (nestačí jen zdravotní podmínka 70 %, musí být splněna i potřebná doba dle § 40); NSS 1 Ad 20/2019 (obě podmínky kumulativně, jinak nárok nevzniká).
+- *Judikatura:* KS v Hradci Králové 32 Ad 17/2024 (nestačí jen zdravotní podmínka 70 %, musí být splněna i potřebná doba dle § 40); MS v Praze 1 Ad 20/2019 (obě podmínky kumulativně, jinak nárok nevzniká).
 
 **4. Subsumpce.** Věk 45 < 65 → splněno. Invalidita III. stupně → splněno. Potřebná doba pojištění (§ 40 — nad 28 let: 5 let v posledních 10 letech): jen 3 roky → **nesplněno**. Pracovní úraz (písm. b) netvrzen → výjimka neaktivována. Podmínky kumulativní → nárok nevzniká.
 
-**5. Řešení.** Nárok dle § 38 písm. a) nevzniká pro nedostatek potřebné doby (NSS 32 Ad 17/2024). Je třeba prověřit: (i) alternativní okna § 40 odst. 2 (nad 38 let — 10 let ve 20letém okně; pan Urban má 45 let, ale jen 3 roky), (ii) zda invalidita nevznikla následkem pracovního úrazu/nemoci z povolání (pak doba není třeba). Při negativním výsledku zbývá čekat na konverzi do starobního důchodu (§ 29 odst. 4) v 65 letech.
+**5. Řešení.** Nárok dle § 38 písm. a) nevzniká pro nedostatek potřebné doby (KS v Hradci Králové 32 Ad 17/2024). Je třeba prověřit: (i) alternativní okna § 40 odst. 2 (nad 38 let — 10 let ve 20letém okně; pan Urban má 45 let, ale jen 3 roky), (ii) zda invalidita nevznikla následkem pracovního úrazu/nemoci z povolání (pak doba není třeba). Při negativním výsledku zbývá čekat na konverzi do starobního důchodu (§ 29 odst. 4) v 65 letech.
 
 **6. Varianty.** (a) Invalidita by vznikla pracovním úrazem → nárok i bez potřebné doby (písm. b). (b) Pan Urban by měl 5 let v posledních 10 letech → nárok vzniká.
 
 ##### G. Protiargumenty a rizika
 
-- *Protiargument:* „Při tak těžké invaliditě musí stačit zdravotní podmínka." — Neutralizace: NSS 1 Ad 20/2019 a 32 Ad 17/2024 — zákon je jednoznačný, podmínky jsou kumulativní.
+- *Protiargument:* „Při tak těžké invaliditě musí stačit zdravotní podmínka." — Neutralizace: MS v Praze 1 Ad 20/2019 a KS v Hradci Králové 32 Ad 17/2024 — zákon je jednoznačný, podmínky jsou kumulativní.
 - *Protiargument:* „Nemoc z povolání spadá pod písm. b)." — Neutralizace: text hovoří jen o „pracovním úrazu"; judikatura NSS sice systematicky rozšiřuje na nemoci z povolání, ale jde o výklad, nikoli jednoznačnou dikci — riziko sporu.
 - *Slabé místo:* Posuvné okno § 40 je složité; chybné určení rozhodného období může vést k nesprávnému zamítnutí — nutno přezkoumat všechna okna (10 let, 20 let, po vzniku invalidity).
 
@@ -1577,7 +1577,7 @@ Tato úprava je mimořádně příznivá pro pojištěnce, kteří utrpěli inva
 - *Komentované ustanovení:* § 40 odst. 1 (gradient dle věku — 24–26 let: 3 roky), odst. 2 (okno před vznikem invalidity; do 28 let celý život), odst. 3 (zápočet studia — po 18. roce prvních 6 let).
 - *Související ustanovení téhož zákona:* § 38 (podmínky nároku), § 12 odst. 1 (náhradní doby), § 5 odst. 2 písm. a) (uchazeči o zaměstnání).
 - *Související předpisy:* zákon č. 582/1991 Sb. (evidence dob a studia).
-- *Judikatura:* NSS 32 Ad 17/2024 (bez splnění potřebné doby nárok nevzniká ani při invaliditě III. stupně) — význam i pro zápočet studia jako „záchrany" doby.
+- *Judikatura:* KS v Hradci Králové 32 Ad 17/2024 (bez splnění potřebné doby nárok nevzniká ani při invaliditě III. stupně) — význam i pro zápočet studia jako „záchrany" doby.
 
 **4. Subsumpce.** Věk 24–26 → potřebná doba 3 roky; okno = celý život před invaliditou (do 28 let). Doba z práce: cca 2 roky. Doba studia po 18. roce (prvních 6 let) dle odst. 3: studium 18–23 let = 5 let → započítatelné. Celkem 2 + (relevantní část studia) ≥ 3 roky → **podmínka splněna**.
 
@@ -1707,7 +1707,7 @@ V opačném případě se dopočtená doba **krátí v poměru** délky doby poj
 - *Komentované ustanovení:* § 41 odst. 1 (základní výměra), odst. 2 (sazba dle stupně), odst. 3 (minimum), odst. 4 (přepočet dle přílohy č. 2), odst. 5–6 (dopočtená doba).
 - *Související ustanovení téhož zákona:* § 34 odst. 1 (sazba), § 33 odst. 2 (minimum), § 39 (stupně invalidity), § 32 (důchodový věk pro dopočet).
 - *Související předpisy:* příloha č. 2 zákona (koeficienty přepočtu); zákon č. 582/1991 Sb.
-- *Judikatura:* k dopočtené době a ústavnosti konstrukce výše srov. obecnou judikaturu NSS o solidaritě systému (NSS 3 Ad 37/2015).
+- *Judikatura:* k dopočtené době a ústavnosti konstrukce výše srov. judikaturu o solidaritě systému (NSS 2 Ads 71/2015-16; KS v Brně 3 Ad 37/2015).
 
 **4. Subsumpce.** Dopočtená doba (odst. 5): od vzniku nároku (35 let) do důchodového věku (65 let) = 30 let. Celková doba = 10 + 30 = 40 let. Procentní výměra III. stupně = 40 × 1,495 % (rok 2026) ≈ 59,8 % výpočtového základu (bez dopočtu by činila jen 15 %). Při zlepšení na II. stupeň (odst. 4): nová výměra = dosavadní × koeficient z přílohy č. 2 (III.→II. = × 1/2).
 
@@ -2952,7 +2952,7 @@ Dílčí důchod se vyplácí v poměru českých dob k celkové době pojiště
 
 - *NS* [25 Cdo 4066/2016](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/8A338CBB77FC659AC1258240002B91E0?openDocument) — kat. A, 28. 11. 2017
   > „Nárok na náhradu za ztrátu na výdělku po skončení pracovní neschopnosti zaniká invalidnímu důchodci dnem, kdy mu ze zákona vznikl nárok na výplatu starobního důchodu"
-- *NSS* [175 Ad 10/2025 - 25](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/769051) — 5. 1. 2026
+- *KS v Ústí nad Labem* [175 Ad 10/2025 - 25](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/769051) — 5. 1. 2026
   > „v případě transformovaného starobního důchodu přiznaného podle § 61a odst. 1 zákona č. 155/1995 Sb., o důchodovém pojištění, se neuplatní § 34 odst. 4 citovaného zákona upravující zvýšení procentní výměry důchodu, neboť toto ustanovení se vztahuje pouze na starobní důchod, na který pojištěnci vznikl nárok podle § 29 odst. 1 nebo 3 téhož zákona"
 
 #### Automatická přeměna (odst. 1)
@@ -3006,7 +3006,7 @@ Pro účely souběhu (§ 59) se na přeměněný starobní důchod **hledí jako
 - *Komentované ustanovení:* § 61a odst. 1 (automatická přeměna v 65 letech), odst. 2 (výše = dosavadní invalidní; žádost o zvýšení za dítě do 2 let), odst. 3 (souběh s § 29), odst. 4 (souběh dle § 59 — hledí se jako na invalidní).
 - *Související ustanovení téhož zákona:* § 34a (zvýšení za vychované dítě), § 29 (řádný starobní), § 33 odst. 2 (minimální PV), § 58 odst. 3.
 - *Související předpisy:* —
-- *Judikatura:* NSS 175 Ad 10/2025 — na transformovaný starobní podle § 61a odst. 1 se neuplatní § 34 odst. 4 (bonifikace za práci), to platí jen pro starobní podle § 29; NS 25 Cdo 4066/2016 — nárok na náhradu za ztrátu na výdělku zaniká dnem vzniku nároku na výplatu starobního důchodu.
+- *Judikatura:* KS v Ústí nad Labem 175 Ad 10/2025 (shodně NSS 3 Ads 57/2013-15) — na transformovaný starobní podle § 61a odst. 1 se neuplatní § 34 odst. 4 (bonifikace za práci), to platí jen pro starobní podle § 29; NS 25 Cdo 4066/2016 — nárok na náhradu za ztrátu na výdělku zaniká dnem vzniku nároku na výplatu starobního důchodu.
 
 **4. Subsumpce.** Přeměna nastala ex lege ke dni 65. narozenin. Žádost o zvýšení za vychované dítě podle odst. 2 věty třetí lze podat nejpozději do 2 let ode dne vzniku nároku na přeměněný starobní důchod. Horák žádá po 3 letech — lhůta marně uplynula, zvýšení proto nenáleží.
 
@@ -3215,7 +3215,7 @@ Splatné částky důchodu, které by náležely zemřelému, přecházejí mimo
 
 - *NSS* [10 Ads 58/2014 - 35](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/631164) — 3. 4. 2014
   > „Zákonodárce stanovil legitimní pořadí kategorií osob povinných k vypořádání přeplatku na důchodové dávce již zemřelého oprávněného. … Podle zdejšího soudu je nepochybné, že v obvyklých případech § 64 odst. 5 minimalizuje počet soudních sporů a slouží k rychlému a efektivnímu uspořádání věcí. O protiústavnosti takto nastavené normy proto nelze vůbec hovořit"
-- *NSS* [2 Ad 8/2014 - 26](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/464456) — 29. 1. 2018
+- *MS v Praze* [2 Ad 8/2014 - 26](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/464456) — 29. 1. 2018
   > „Aby nedocházelo k nehospodárnému nakládání s finančními prostředky státu, když byla právní odpovědnost na vrácení neoprávněně vyplaceného důchodu dlouhodobě původně uzákoněna jen při výplatě důchodu na účet manžela, byla provedena rozsáhlá a zásadní novela § 64 zákona č. 155/1995 Sb., jíž byl rozšířen okruh osob zodpovídajících za vznik přeplatku na důchodu po úmrtí důchodce při výplatě důchodu na účet o disponenty, manžela či manželku se vznikem nároku na pozůstalostní důchod, dále děti či rodiče žijící v jedné domácnosti"
 
 #### Příjemce důchodu (odst. 1)
@@ -3258,7 +3258,7 @@ Pro **hotovostní výplatu** platí, že **osoba převzavší splátky** je povi
 - *Komentované ustanovení:* § 64 odst. 6 (povinnost banky vrátit splátky, zákaz započtení na své pohledávky), odst. 7 (odpovědnost dispoziční osoby / manžela, poté dětí a rodičů ve společné domácnosti; jinak dluh do dědictví), odst. 2 (výplata na účet manžela).
 - *Související ustanovení téhož zákona:* § 54 (nárok na výplatu), § 56 odst. 1 písm. c) (přeplatek), § 63 (přechod nevyplacených částek).
 - *Související předpisy:* zákon č. 582/1991 Sb. (vymáhání přeplatku), občanský zákoník (dědictví, bezdůvodné obohacení).
-- *Judikatura:* NSS 10 Ads 58/2014 — legitimní pořadí osob povinných k vypořádání přeplatku po zemřelém; NSS 2 Ad 8/2014 — novelou rozšířen okruh odpovědných osob (disponenti, manžel s pozůstalostním důchodem, děti a rodiče ve společné domácnosti).
+- *Judikatura:* NSS 10 Ads 58/2014 — legitimní pořadí osob povinných k vypořádání přeplatku po zemřelém; MS v Praze 2 Ad 8/2014 — novelou rozšířen okruh odpovědných osob (disponenti, manžel s pozůstalostním důchodem, děti a rodiče ve společné domácnosti).
 
 **4. Subsumpce.** Splátka nenáležela, neboť oprávněný zemřel před počátkem období, na které byla vyplacena. Primárně má splátku vrátit banka na výzvu plátce (odst. 6) a nesmí ji použít na své pohledávky. Nedošlo-li k vrácení bankou, odpovídá dispoziční osoba / manželka (odst. 7); byla-li částka zčásti převedena dceři, banka sdělí údaje k identifikaci třetí osoby.
 
@@ -3548,7 +3548,7 @@ Tato složka je **automatická** — vždy se přizpůsobí novou výši průmě
 Nárůst PV = Růst cen + 1/3 × Růst reálné mzdy
 ```
 
-Toto je klíčová formule. Po reformě 2024 (zákon č. 270/2023 Sb.) byla **podstatně utlumena** — předtím byl koeficient **1/2** růstu reálných mezd, nyní pouze **1/3**. To znamená:
+Toto je klíčová formule. Novelou č. 270/2023 Sb. (účinnost od 1. 10. 2023) byla **podstatně utlumena** — předtím byl koeficient **1/2** růstu reálných mezd, nyní pouze **1/3**. To znamená:
 
 - Důchodci nadále získávají **plnou inflační kompenzaci** (růst cen);
 - Ale jen **třetinu (namísto poloviny)** podílu na růstu reálné mzdy.
@@ -3671,8 +3671,8 @@ Stejné pravidlo jako u § 67 — předčasné důchody se mimořádnou valoriza
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 67a odst. 1 (práh 5 %), odst. 3 (termín), odst. 4 (koeficient 30 %).
 - *Související ustanovení téhož zákona:* § 67 odst. 4 (způsob zjištění růstu cen), § 67aa (dočasný přídavek jako kompenzace), § 67 odst. 6 věta druhá (započtení § 67a do následující pravidelné valorizace), § 67a odst. 7 (předčasné důchody).
-- *Související předpisy:* zákon č. 70/2023 Sb. a č. 270/2023 Sb.; prováděcí nařízení vlády dle odst. 8.
-- *Judikatura:* k mimořádné valorizaci po novele č. 70/2023 Sb. probíhala intenzivní ústavněprávní debata o nepřímé retroaktivitě a legitimním očekávání; nosný závěr soudní praxe — parametrické snížení valorizace do budoucna není zásahem do nabytých práv, pokud zachovává jádro dávky.
+- *Související předpisy:* zákon č. 71/2023 Sb. a č. 270/2023 Sb.; prováděcí nařízení vlády dle odst. 8.
+- *Judikatura:* k omezení mimořádné valorizace novelou č. 71/2023 Sb. nález ÚS ze dne 17. 1. 2024, sp. zn. Pl. ÚS 30/23 (č. 36/2024 Sb.) — návrh zamítnut; nešlo o pravou retroaktivitu, zásah do legitimního očekávání (nepravá retroaktivita) byl ospravedlněn veřejným zájmem a zákonodárce může důchodové dávky do budoucna měnit při zachování podstaty práva podle čl. 30 odst. 1 Listiny.
 
 **4. Subsumpce.** Práh 5 % byl dosažen v dubnu → dle odst. 3 (březen až červen) se procentní výměry zvýší od splátky splatné v pátém měsíci po dubnu, tj. od září. Zvýšení odpovídá 30 % růstu cen u průměrného starobního důchodu (odst. 4), zaokrouhleno na celé koruny nahoru (odst. 5).
 
@@ -3813,7 +3813,7 @@ Synchronizační pravidlo: pokud poživatel dosáhne 85 let **přesně v měsíc
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 67ab odst. 1 (paušály 1 000 / 2 000 Kč), odst. 2 (přiřazení k starobnímu důchodu a synchronizace s valorizací).
 - *Související ustanovení téhož zákona:* § 67 a § 67a (valorizace), § 4 odst. 2 (souběh důchodů), §§ 58–59 (souběhová pravidla).
-- *Související předpisy:* zákon č. 270/2023 Sb.
+- *Související předpisy:* zákon č. 191/2018 Sb. (zavedení zvýšení od 1. 1. 2019, tehdy jako § 67a); zákon č. 270/2023 Sb. (přečíslování na § 67ab).
 - *Judikatura:* věkový bonus je novou úpravou bez ustálené judikatury; nosný interpretační přístup — paušální navýšení k procentní výměře se posuzuje podle jednoznačného textu odst. 2.
 
 **4. Subsumpce.** Paní M. má více důchodů → bonus se dle odst. 2 věty první připočte k procentní výměře **starobního** důchodu. Protože dosáhla 85 let v měsíci valorizace, bonus se dle odst. 2 věty druhé připočte k **již valorizované** procentní výměře — nedochází ke ztrátě valorizační složky.
@@ -3888,7 +3888,7 @@ Historická jednorázová zvýšení (§§ 67b, 67c, 67ca) jsou dnes relevantní
 
 ## Hlava osmá — Snížení starobních důchodů některým představitelům komunistického režimu (§§ 67d–67g)
 
-> **Téma hlavy:** Hlava osmá zavádí **lex specialis retributivního charakteru** — snížení starobních důchodů osobám, které byly v období 25. února 1948 až 17. listopadu 1989 představiteli komunistického režimu. Mechanismus byl uveden do zákona novelou č. 270/2023 Sb. (s odloženou účinností) a má za cíl **morální a finanční nápravu** ve vztahu k osobám, jež se podílely na fungování totalitního režimu. Ustanovení vyvolala významnou ústavněprávní diskusi (otázky proporcionality, retroaktivity a kolektivní viny) a jsou předmětem nálezů Ústavního soudu.
+> **Téma hlavy:** Hlava osmá zavádí **lex specialis retributivního charakteru** — snížení starobních důchodů osobám, které byly v období 25. února 1948 až 17. listopadu 1989 představiteli komunistického režimu. Mechanismus byl uveden do zákona novelou č. 455/2022 Sb. (účinnost od 1. 1. 2023, snížení od splátek splatných v březnu 2024; okruh představitelů rozšířen o § 67d odst. 1 písm. k) až x) zákonem č. 214/2025 Sb.) a má za cíl **morální a finanční nápravu** ve vztahu k osobám, jež se podílely na fungování totalitního režimu. Ustanovení vyvolala významnou ústavněprávní diskusi (otázky proporcionality, retroaktivity a kolektivní viny).
 
 #### § 67d — Definice „představitele" a vyloučení
 
@@ -3964,7 +3964,7 @@ Historická jednorázová zvýšení (§§ 67b, 67c, 67ca) jsou dnes relevantní
 
 **Judikatura (z místních zdrojů):**
 
-- *NSS* [55 Ad 8/2024 - 73](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/747057) — 30. 10. 2025
+- *KS v Českých Budějovicích* [55 Ad 8/2024 - 73](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/747057) — 30. 10. 2025 (přebírá závěry rozsudku NSS ze dne 16. 9. 2025, č. j. 1 Ads 116/2025-26)
   > „Za zvolené kritérium rozlišování tak lze označit výkon určité (dostatečně vysoké) funkce v rámci mocenského aparátu komunistického režimu, což nelze považovat za hledisko rozlišování, které by bylo jakkoliv podezřelé. Právě naopak, pokud Česká republika jako demokratický právní stát již v minulosti deklarovala, že komunistický režim považuje za protiprávní, zločinný, nelegitimní a zavrženíhodný …, považuje Nejvyšší správní soud skutečnost, že se některé osoby na udržování tohoto režimu v zásadní míře podílely, za legitimní rozlišovací znak"
 
 #### Časové vymezení (odst. 1) — kontext
@@ -4013,7 +4013,7 @@ Tento mechanismus chrání před arbitrárním snižováním — postavení pře
 - *Komentované ustanovení:* § 67d odst. 1 (taxativní výčet 24 funkcí), odst. 2 písm. a) (vyloučení rehabilitovaných), odst. 3 (procesní podmínka — seznam ÚSTR).
 - *Související ustanovení téhož zákona:* § 67e a § 67f (vlastní snížení), § 67g (vyloučení přeplatku).
 - *Související předpisy:* zákon č. 119/1990 Sb. a č. 87/1991 Sb. (rehabilitace), č. 357/2005 Sb., č. 255/1946 Sb., č. 221/1999 Sb., č. 262/2011 Sb. (důvody vyloučení); zákon č. 181/2007 Sb. (ÚSTR); zákon č. 198/1993 Sb.; ZOPSZ (seznam a námitky).
-- *Judikatura:* NSS 55 Ad 8/2024 (citováno výše) — výkon dostatečně vysoké funkce v mocenském aparátu je legitimním rozlišovacím kritériem, nejde o podezřelé hledisko.
+- *Judikatura:* NSS 1 Ads 116/2025-26, bod 42 (citováno výše prostřednictvím KS v Českých Budějovicích 55 Ad 8/2024) — výkon dostatečně vysoké funkce v mocenském aparátu je legitimním rozlišovacím kritériem, nejde o podezřelé hledisko.
 
 **4. Subsumpce.** Pan O. formálně naplnil znak odst. 1 písm. b). Avšak odst. 2 písm. a) **vylučuje** osoby účastné rehabilitace dle zákona č. 119/1990 Sb. Pan O. takovou rehabilitaci doloží → negativní vymezení se uplatní a status „představitele" se na něj nevztahuje, bez ohledu na zařazení do seznamu.
 
@@ -4023,7 +4023,7 @@ Tento mechanismus chrání před arbitrárním snižováním — postavení pře
 
 ##### G. Protiargumenty a rizika
 
-- *Protiargument:* „Jde o kolektivní vinu za pouhý výkon funkce, bez posouzení konkrétního jednání." Neutralizace: NSS 55 Ad 8/2024 — výkon vysoké funkce v mocenském aparátu je legitimní rozlišovací kritérium; negativní vymezení (odst. 2) navíc individualizuje výjimky.
+- *Protiargument:* „Jde o kolektivní vinu za pouhý výkon funkce, bez posouzení konkrétního jednání." Neutralizace: NSS 1 Ads 116/2025-26 — výkon vysoké funkce v mocenském aparátu je legitimní rozlišovací kritérium; negativní vymezení (odst. 2) navíc individualizuje výjimky.
 - *Protiargument:* „Zařazení do seznamu ÚSTR je arbitrární." Neutralizace: seznam vzniká z archivních materiálů, osoba má právo být vyslechnuta a má opravné prostředky (odst. 3, § 88 ZOPSZ).
 - *Slabé místo:* dokazování doby výkonu funkce z archivů může být sporné, zvlášť u nejasných organizačních struktur (písm. l–x).
 
@@ -4098,7 +4098,7 @@ Pro dílčí důchod (§ 61) se nejprve snižuje **celá** procentní výměra d
 - *Komentované ustanovení:* § 67e odst. 1 (300 Kč za každý i započatý rok = 365 dnů), odst. 3 a 4 (dolní hranice dle § 8 odst. 2 a 3 zákona č. 262/2011 Sb.).
 - *Související ustanovení téhož zákona:* § 34 až 36 (výpočet procentní výměry), § 61a (přeměna invalidního — odst. 2), § 67d (definice a seznam), § 67fa (fixace verze zákona č. 262/2011 Sb.), § 67f (důchody přiznané dříve).
 - *Související předpisy:* zákon č. 262/2011 Sb. (§ 8 — nejnižší procentní výměra); právní předpisy EU / mezinárodní smlouvy (dílčí důchod — odst. 5).
-- *Judikatura:* NSS 55 Ad 8/2024 (legitimita rozlišení); k proporcionalitě snížení obecný nosný závěr — pevná sazba a chráněné minimum svědčí o proporcionalitě.
+- *Judikatura:* NSS 1 Ads 116/2025-26 (legitimita rozlišení); k proporcionalitě snížení obecný nosný závěr — pevná sazba a chráněné minimum svědčí o proporcionalitě.
 
 **4. Subsumpce.** Důchod přiznán po 29. 2. 2024 → skupina A spadá pod odst. 1. Doba 17 let → 17 × 300 = 5 100 Kč snížení. Avšak dle odst. 3 a 4 nesmí procentní výměra po snížení klesnout pod nejnižší procentní výměru dle § 8 odst. 2 a 3 zákona č. 262/2011 Sb. (ve znění k 1. 1. 2024 — § 67fa). Pokud by 5 100 Kč dostalo výměru pod tuto hranici, snížení se provede jen do této hranice.
 
@@ -4197,7 +4197,7 @@ Pokud je snížený starobní důchod vyplácen v souběhu s vdovským/vdovecký
 - *Komentované ustanovení:* § 67f odst. 1 (snížení k 29. 2. 2024 / 31. 10. 2026), odst. 2 a 3 (dolní hranice), odst. 5 (datum provedení dle předání seznamu), odst. 6 (souběh s vdovským).
 - *Související ustanovení téhož zákona:* § 67d (definice, výjimky, seznam), § 67e (nově přiznané důchody), § 67g (vyloučení přeplatku — ex nunc), § 59 (souběh).
 - *Související předpisy:* zákon č. 262/2011 Sb. (§ 8); zákon č. 198/1993 Sb.; čl. 11 Listiny a čl. 1 Dodatkového protokolu k EÚLP (ochrana majetku).
-- *Judikatura:* NSS 55 Ad 8/2024 (legitimní rozlišovací kritérium); ESLP Olesiak proti Polsku (8. 6. 2023) — snížení důchodů funkcionářů komunistických bezpečnostních složek je konvenčně konformní, s důrazem na individuální posouzení.
+- *Judikatura:* NSS 1 Ads 116/2025-26 (legitimní rozlišovací kritérium); ESLP Olesiak proti Polsku (8. 6. 2023) — snížení důchodů funkcionářů komunistických bezpečnostních složek je konvenčně konformní, s důrazem na individuální posouzení.
 
 **4. Subsumpce.** Paní R. je ve skupině B; důchod přiznán před 1. 11. 2026 → odst. 1 věta druhá. Snížení 300 Kč za rok od splátky splatné v listopadu 2026 (seznam předán do 30. 4. 2026 — odst. 5). Jde o **nepřímou retroaktivitu** (úprava do budoucna u dosavadního důchodu), nikoli pravou — již vyplacené částky se nevracejí (§ 67g). Snížení respektuje dolní hranici (odst. 2, 3).
 
@@ -4324,7 +4324,7 @@ Toto pravidlo:
 
 **Typicky rozhodné důkazy / podklady:** výplatní historie ČSSZ, doklad o datu předání seznamu ÚSTR plátci, výpočet rozdílu mezi nesníženou a sníženou výší, případná výzva k vrácení přeplatku.
 
-> **Závěrečné shrnutí kapitoly.** Část čtvrtá zákona o důchodovém pojištění obsahuje **hmotněprávní architekturu** celého důchodového systému. Reformy 2023–2024 (zákony č. 270/2023 Sb. a č. 417/2024 Sb.) podstatně modifikovaly klíčové parametry: zvýšila důchodový věk pro ročníky narozené po 1988 na 67 let; postupně snížila procentní sazbu z 1,5 % na 1,45 %; zpřísnila předčasné důchody; zmenšila valorizační koeficient z 1/2 na 1/3 růstu reálných mezd; a — jako mimořádný (lex specialis) prvek — zavedla retributivní snížení důchodů představitelům komunistického režimu. Současně zákon obsahuje rozsáhlou **ochrannou architekturu**: minimální procentní výměry (§ 33 odst. 2, § 41 odst. 3), dolní hranice valorizace (§ 67 odst. 7 — 2,7 %), věkové bonusy (§ 67ab), automatické přeměny invalidního na starobní (§ 61a) a komplexní pravidla souběhů (§§ 58–61). Kombinací těchto instrumentů vytváří **vyvážený systém** mezi pojistnou ekvivalencí a sociální solidaritou — s tendencí k posílení sociálního prvku v oblasti minimálních výměr a věkových bonusů, a oslabení ekvivalence v oblasti redukčních koeficientů (§ 17 a násl.) a snižujících se procentních sazeb.
+> **Závěrečné shrnutí kapitoly.** Část čtvrtá zákona o důchodovém pojištění obsahuje **hmotněprávní architekturu** celého důchodového systému. Reformy 2023–2024 (zákony č. 270/2023 Sb. a č. 417/2024 Sb.) podstatně modifikovaly klíčové parametry: zvýšily důchodový věk pro ročníky narozené po 1988 na 67 let; postupně snížily procentní sazbu z 1,5 % na 1,45 %; zpřísnily předčasné důchody; zmenšily valorizační koeficient z 1/2 na 1/3 růstu reálných mezd. Jako mimořádný (lex specialis) prvek zavedla již novela č. 455/2022 Sb. retributivní snížení důchodů představitelům komunistického režimu. Současně zákon obsahuje rozsáhlou **ochrannou architekturu**: minimální procentní výměry (§ 33 odst. 2, § 41 odst. 3), dolní hranice valorizace (§ 67 odst. 7 — 2,7 %), věkové bonusy (§ 67ab), automatické přeměny invalidního na starobní (§ 61a) a komplexní pravidla souběhů (§§ 58–61). Kombinací těchto instrumentů vytváří **vyvážený systém** mezi pojistnou ekvivalencí a sociální solidaritou — s tendencí k posílení sociálního prvku v oblasti minimálních výměr a věkových bonusů, a oslabení ekvivalence v oblasti redukčních koeficientů (§ 17 a násl.) a snižujících se procentních sazeb.
 
 ---
 

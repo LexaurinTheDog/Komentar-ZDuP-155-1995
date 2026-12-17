@@ -169,7 +169,7 @@ Pojem **„pojištěnec"** je legislativní zkratkou pokrývající jak osobu, k
 
 **Judikatura (z místních zdrojů):**
 
-- *NSS* [33 Ad 35/2011 - 17](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/561960) — 13. 2. 2012
+- *KS v Brně* [33 Ad 35/2011 - 17](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/561960) — 13. 2. 2012
   > „Krajský soud v Brně v souladu s judikaturou NSS (4 Ads 163/2009 ze dne 13.4.2011) uvedl, že z ust. § 3 odst. 1 zákona č. 155/1995 Sb., o důchodovém pojištění v platném znění a § 63 téhož zákona a contrario, lze dovodit, že nárok na výplatu důchodu zaniká zásadně smrtí, přičemž posledně uvedené ustanovení zakotvuje pro případ smrti oprávněného výhradně přechod nároku na částky splatné do dne smrti oprávněného…"
 
 #### Právní osobnost a svéprávnost — rekodifikační adaptace
@@ -199,7 +199,7 @@ Pro osoby bez plné svéprávnosti se použijí obecné instituty zastoupení po
 - *Komentované ustanovení:* § 3 ZDuP — způsobilost být účastníkem řízení o invalidním důchodu vzniká ukončením povinné školní docházky; přiznáním důchodu vzniká plná svéprávnost trvající do zletilosti.
 - *Související ustanovení téhož zákona:* § 4 odst. 1 písm. b) (invalidní důchod), § 42 (invalidní důchod z mládí), § 64 (zvláštní příjemce), § 63 (zánik nároku smrtí).
 - *Související předpisy:* § 30, § 37 (emancipace), § 672 odst. 2, § 928 a násl. OZ; zákon č. 89/2012 Sb.
-- *Judikatura:* NSS 33 Ad 35/2011 (citovaný zde) — z § 3 odst. 1 a § 63 a contrario plyne, že nárok na výplatu zaniká zásadně smrtí; ust. o svéprávnosti přebírá soukromoprávní konstrukci OZ.
+- *Judikatura:* KS v Brně 33 Ad 35/2011 (citovaný zde; v souladu s NSS 4 Ads 163/2009) — z § 3 odst. 1 a § 63 a contrario plyne, že nárok na výplatu zaniká zásadně smrtí; ust. o svéprávnosti přebírá soukromoprávní konstrukci OZ.
 
 **4. Subsumpce.** M. ukončila povinnou školní docházku → má způsobilost být účastníkem řízení o invalidním důchodu (§ 3 odst. 2 věta druhá). Dnem přiznání důchodu jí vzniká fikce plné svéprávnosti ve vztahu k tomuto důchodu, trvající do 18 let. Může tedy sama podat odvolání i přebírat výplatu.
 
@@ -1462,7 +1462,7 @@ Smyslem této redukce je **omezit progresivitu důchodu** ve vztahu k vysokým v
 
 1. **2011–2014** (odst. 1) — čtyři pásma: 100 % / 28–29 % / 13–22 % / 3–10 %. Tento systém byl reakcí na nález Ústavního soudu **Pl. ÚS 8/07** (z 23. 3. 2010), který zrušil část tehdejší redukce jako příliš drastickou pro vysokopříjmové pojištěnce (porušení rovnosti). Postupně byly redukční koeficienty „srovnávány".
 2. **2015–2025** (odst. 2) — zjednodušení na **dvě pásma**: 100 % do první redukční hranice (44 % průměrné mzdy), 26 % mezi první a druhou redukční hranicí (400 % průměrné mzdy), nad druhou redukční hranicí se nepřihlíží.
-3. **Po roce 2025** (odst. 3) — **postupné snižování** prvního pásma ze 100 % na 90 % (po 1 % ročně v období 2026–2034, pak 90 % stabilně). Toto je významná **parametrická úsporová změna** zaváděná novelou z roku 2023 (zákon č. 270/2023 Sb.) — jejím cílem je dlouhodobá fiskální udržitelnost.
+3. **Po roce 2025** (odst. 3) — **postupné snižování** prvního pásma ze 100 % na 90 % (po 1 % ročně v období 2026–2034, pak 90 % stabilně). Toto je významná **parametrická úsporová změna** zavedená důchodovou reformou (zákon č. 417/2024 Sb.) — jejím cílem je dlouhodobá fiskální udržitelnost.
 
 #### Redukční hranice (odst. 4) — definované poměrem k průměrné mzdě
 
@@ -1494,7 +1494,7 @@ Pro výpočet konkrétního důchodu se použijí redukční hranice **platné v
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 15 ZDuP — odst. 2 a 3 (redukční pásma 2015–2025 a po 2025: 99 % do první hranice v roce 2026, 26 % do druhé, nad ni se nepřihlíží), odst. 4 (hranice 44 % a 400 % průměrné mzdy), odst. 5 (průměrná mzda), odst. 6 (hranice roku přiznání).
 - *Související ustanovení téhož zákona:* § 16 (osobní vyměřovací základ), § 17 (VVZ, přepočítací koeficient), § 34 odst. 1 (1,5 % VZ za rok pojištění).
-- *Související předpisy:* zákon č. 270/2023 Sb. (parametrická novela snižující první pásmo); zákon č. 589/1992 Sb. (maximální vyměřovací základ).
+- *Související předpisy:* zákon č. 417/2024 Sb. (důchodová reforma snižující první pásmo); zákon č. 589/1992 Sb. (maximální vyměřovací základ).
 - *Judikatura:* ÚS Pl. ÚS 8/07 (citovaný zde) — nadměrná redukce bez efektivního zastropování odvodů porušuje čl. 1 a čl. 3 odst. 1 Listiny; vedla k úpravě pásem.
 
 **4. Subsumpce.** OVZ pana K. se redukuje: do první redukční hranice (44 % průměrné mzdy) 99 % (rok 2026), mezi první a druhou hranicí (400 %) 26 %, nad druhou hranicí se nepřihlíží (§ 15 odst. 3). Použijí se hranice platné v roce přiznání (odst. 6). Výsledný výpočtový základ je výrazně nižší než nominální OVZ.

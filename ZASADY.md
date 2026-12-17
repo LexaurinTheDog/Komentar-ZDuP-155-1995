@@ -21,7 +21,7 @@ Vytěženo bylo 75 judikatorních tezí z 69 místních rozhodnutí.
 
 ### [§ 3 — Způsobilost osob v právních vztazích pojištění](https://e-sbirka.gov.cz/sb/1995/155#par_3)
 
-- *NSS* [33 Ad 35/2011 - 17](judikatura/NSS-33-Ad-35-2011-17.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/561960)) — 13. 2. 2012, citovaná pasáž
+- *KS v Brně* [33 Ad 35/2011 - 17](judikatura/NSS-33-Ad-35-2011-17.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/561960)) — 13. 2. 2012, citovaná pasáž
   > „Krajský soud v Brně v souladu s judikaturou NSS (4 Ads 163/2009 ze dne 13.4.2011) uvedl, že z ust. § 3 odst. 1 zákona č. 155/1995 Sb., o důchodovém pojištění v platném znění a § 63 téhož zákona a contrario, lze dovodit, že nárok na výplatu důchodu zaniká zásadně smrtí, přičemž posledně uvedené ustanovení zakotvuje pro případ smrti oprávněného výhradně přechod nároku na částky splatné do dne smrti oprávněného…“
 
 ### [§ 4 — Druhy důchodů a jejich výše](https://e-sbirka.gov.cz/sb/1995/155#par_4)
@@ -132,7 +132,7 @@ Vytěženo bylo 75 judikatorních tezí z 69 místních rozhodnutí.
 
 ### [§ 34 — Procentní sazba a bonifikace](https://e-sbirka.gov.cz/sb/1995/155#par_34)
 
-- *NSS* [3 Ad 37/2015 - 29](judikatura/NSS-3-Ad-37-2015-29.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/521842)) — 13. 4. 2017, citovaná pasáž
+- *KS v Brně* [3 Ad 37/2015 - 29](judikatura/NSS-3-Ad-37-2015-29.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/521842)) — 13. 4. 2017, citovaná pasáž (první věta převzata z rozsudku NSS ze dne 13. 11. 2013, č. j. 3 Ads 129/2012-26)
   > „právní úprava navýšení výpočtového základu podle § 34 odst. 4 zákona č. 155/1995 Sb., o důchodovém pojištění, není v rozporu s principem rovnosti podle článku 3 Listiny základních práv a svobod, ani v rozporu s právem na přiměřené hmotné zabezpečení ve stáří podle článku 30 odst. 1 Listiny základních práv a svobod.“ … stávající důchodový systém je založen více na principu solidarity, než na principu zásluhovosti“
 - *NSS* [4 Ads 71/2011 - 56](judikatura/NSS-4-Ads-71-2011-56.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/622219)) — 19. 8. 2011, citovaná pasáž
   > „považovala-li Česká správa sociálního zabezpečení ve dříve vydaném pravomocném rozhodnutí dobu od neplatného skončení pracovního poměru do jeho skončení dohodou pro účely posouzení povinnosti vrátit přeplatek na starobním důchodu za dobu výdělečné činnosti, byť žalobkyně fakticky žádnou činnost nevykonávala, pak je povinna tutéž dobu hodnotit jako dobu výdělečné činnosti i pro účely zvyšování důchodu podle § 34 odst. 2 zákona č. 155/1995 Sb., o důchodovém pojištění“
@@ -149,9 +149,9 @@ Vytěženo bylo 75 judikatorních tezí z 69 místních rozhodnutí.
 
 ### [§ 38 — Generální klauzule](https://e-sbirka.gov.cz/sb/1995/155#par_38)
 
-- *NSS* [1 Ad 20/2019 - 69](judikatura/NSS-1-Ad-20-2019-69.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/676067)) — 4. 11. 2021, citovaná pasáž
+- *MS v Praze* [1 Ad 20/2019 - 69](judikatura/NSS-1-Ad-20-2019-69.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/676067)) — 4. 11. 2021, citovaná pasáž
   > „pokud se nejedná o invaliditu vzniklou následkem pracovního úrazu, musí osoba mladší 65 let (ve smyslu ust. § 38 písm. a) zákona č. 155/1995 Sb.) kromě podmínky invalidity splňovat i podmínku získání potřebné doby pojištění; obě tyto podmínky přitom musí být splněny kumulativně, jinak příslušný nárok nevzniká. Zákon je v tomto směru formulován zcela jednoznačně a nepřipouští jinou možnost výkladu“
-- *NSS* [32 Ad 17/2024 - 56](judikatura/NSS-32-Ad-17-2024-56.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/743286)) — 21. 5. 2025, citovaná pasáž
+- *KS v Hradci Králové* [32 Ad 17/2024 - 56](judikatura/NSS-32-Ad-17-2024-56.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/743286)) — 21. 5. 2025, citovaná pasáž
   > „Pro vznik nároku na invalidní důchod pro invaliditu III. stupně podle § 38 a § 39 odst. 2 písm. c) zákona č. 155/1995 Sb., o důchodovém pojištění, nestačí, aby byla splněna pouze zdravotní podmínka, tedy pokles pracovní schopnosti o 70 %, ale musí být splněna rovněž podmínka získání potřebné doby pojištění ve smyslu § 40 citovaného zákona. Není-li splněna zákonná podmínka potřebné doby pojištění, pak žalobci nevznikl nárok na invalidní důchod, a to i přes zjištěnou invaliditu“
 
 ### [§ 39 — Invalidita: tři stupně a posouzení](https://e-sbirka.gov.cz/sb/1995/155#par_39)
@@ -202,7 +202,7 @@ Vytěženo bylo 75 judikatorních tezí z 69 místních rozhodnutí.
 
 ### [§ 61a — Automatická konverze v 65 letech](https://e-sbirka.gov.cz/sb/1995/155#par_61a)
 
-- *NSS* [175 Ad 10/2025 - 25](judikatura/NSS-175-Ad-10-2025-25.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/769051)) — 5. 1. 2026, citovaná pasáž
+- *KS v Ústí nad Labem* [175 Ad 10/2025 - 25](judikatura/NSS-175-Ad-10-2025-25.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/769051)) — 5. 1. 2026, citovaná pasáž
   > „v případě transformovaného starobního důchodu přiznaného podle § 61a odst. 1 zákona č. 155/1995 Sb., o důchodovém pojištění, se neuplatní § 34 odst. 4 citovaného zákona upravující zvýšení procentní výměry důchodu, neboť toto ustanovení se vztahuje pouze na starobní důchod, na který pojištěnci vznikl nárok podle § 29 odst. 1 nebo 3 téhož zákona“
 
 ### [§ 63 — Přechod nároku po úmrtí oprávněného](https://e-sbirka.gov.cz/sb/1995/155#par_63)
@@ -214,7 +214,7 @@ Vytěženo bylo 75 judikatorních tezí z 69 místních rozhodnutí.
 
 - *NSS* [10 Ads 58/2014 - 35](judikatura/NSS-10-Ads-58-2014-35.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/631164)) — 3. 4. 2014, citovaná pasáž
   > „Zákonodárce stanovil legitimní pořadí kategorií osob povinných k vypořádání přeplatku na důchodové dávce již zemřelého oprávněného. … Podle zdejšího soudu je nepochybné, že v obvyklých případech § 64 odst. 5 minimalizuje počet soudních sporů a slouží k rychlému a efektivnímu uspořádání věcí. O protiústavnosti takto nastavené normy proto nelze vůbec hovořit“
-- *NSS* [2 Ad 8/2014 - 26](judikatura/NSS-2-Ad-8-2014-26.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/464456)) — 29. 1. 2018, citovaná pasáž
+- *MS v Praze* [2 Ad 8/2014 - 26](judikatura/NSS-2-Ad-8-2014-26.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/464456)) — 29. 1. 2018, citovaná pasáž
   > „Aby nedocházelo k nehospodárnému nakládání s finančními prostředky státu, když byla právní odpovědnost na vrácení neoprávněně vyplaceného důchodu dlouhodobě původně uzákoněna jen při výplatě důchodu na účet manžela, byla provedena rozsáhlá a zásadní novela § 64 zákona č. 155/1995 Sb., jíž byl rozšířen okruh osob zodpovídajících za vznik přeplatku na důchodu po úmrtí důchodce při výplatě důchodu na účet o disponenty, manžela či manželku se vznikem nároku na pozůstalostní důchod, dále děti či rodiče žijící v jedné domácnosti“
 
 ### [§ 67 — Pravidelná valorizace](https://e-sbirka.gov.cz/sb/1995/155#par_67)
@@ -224,7 +224,7 @@ Vytěženo bylo 75 judikatorních tezí z 69 místních rozhodnutí.
 
 ### [§ 67d — Definice „představitele" a vyloučení](https://e-sbirka.gov.cz/sb/1995/155#par_67d)
 
-- *NSS* [55 Ad 8/2024 - 73](judikatura/NSS-55-Ad-8-2024-73.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/747057)) — 30. 10. 2025, citovaná pasáž
+- *KS v Českých Budějovicích* [55 Ad 8/2024 - 73](judikatura/NSS-55-Ad-8-2024-73.md) ([veřejná databáze NSS](https://vyhledavac.nssoud.cz/DokumentOriginal/Text/747057)) — 30. 10. 2025, citovaná pasáž (převzata z rozsudku NSS ze dne 16. 9. 2025, č. j. 1 Ads 116/2025-26, bod 42)
   > „Za zvolené kritérium rozlišování tak lze označit výkon určité (dostatečně vysoké) funkce v rámci mocenského aparátu komunistického režimu, což nelze považovat za hledisko rozlišování, které by bylo jakkoliv podezřelé. Právě naopak, pokud Česká republika jako demokratický právní stát již v minulosti deklarovala, že komunistický režim považuje za protiprávní, zločinný, nelegitimní a zavrženíhodný …, považuje Nejvyšší správní soud skutečnost, že se některé osoby na udržování tohoto režimu v zásadní míře podílely, za legitimní rozlišovací znak“
 
 ### [§ 69 — Retroaktivní vznik nároků podle ZDuP](https://e-sbirka.gov.cz/sb/1995/155#par_69)
